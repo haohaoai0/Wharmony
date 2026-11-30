@@ -1,0 +1,21 @@
+[package]
+name = "wa-native"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Wharmony HarmonyOS Rust Node-API bindings"
+
+[lib]
+name = "wa_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+wa-engine = { path = "../wa-engine" }
+tokio.workspace = true
+napi-ohos = { version = "=1.2.0", default-features = false, features = ["napi8", "async"] }
+napi-derive-ohos = "=1.2.0"
+
+[build-dependencies]
+napi-build-ohos = "=1.2.0"
+cc = "=1.6.0"

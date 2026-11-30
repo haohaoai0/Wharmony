@@ -1,0 +1,116 @@
+{
+  "string": [
+    {
+      "name": "account_validation_state",
+      "value": "Native account validation: %s; passed=%d; stage=%s"
+    },
+    {
+      "name": "fixture_description",
+      "value": "Known image fixture only. No account connection. Stop when a personal photo wallpaper is present."
+    },
+    {
+      "name": "fixture_seed",
+      "value": "Save the known fixture to the emulator photo library"
+    },
+    {
+      "name": "fixture_asset_ready",
+      "value": "Fixture ready. Select only Wharmony_Wallpaper_Fixture_20261101."
+    },
+    {
+      "name": "fixture_photo_verified",
+      "value": "Private copy matches byte for byte and decodes to 720 × 1280."
+    },
+    {
+      "name": "fixture_restored",
+      "value": "Original wallpaper settings restored."
+    },
+    {
+      "name": "fixture_failed",
+      "value": "Validation failed or a personal photo is present. No pass recorded."
+    },
+    {
+      "name": "fixture_restore",
+      "value": "Restore the original wallpaper source"
+    },
+    {
+      "name": "link_review_ready",
+      "value": "Link screen preview"
+    },
+    {
+      "name": "link_review_loading",
+      "value": "Preparing state"
+    },
+    {
+      "name": "link_review_error",
+      "value": "Error state"
+    },
+    {
+      "name": "link_review_countdown",
+      "value": "Retry wait state"
+    },
+    {
+      "name": "link_review_paused",
+      "value": "Background state"
+    },
+    {
+      "name": "link_review_unavailable",
+      "value": "Unavailable state"
+    },
+    {
+      "name": "link_review_closed",
+      "value": "Link preview closed"
+    },
+    {
+      "name": "link_review_material_state",
+      "value": "Preview material %d; original %d; native support %d; save %d"
+    },
+    {
+      "name": "link_review_material_thin",
+      "value": "Preview ultra-thin material"
+    },
+    {
+      "name": "link_review_material_thick",
+      "value": "Preview ultra-thick material"
+    },
+    {
+      "name": "link_review_material_restore",
+      "value": "Restore original material"
+    },
+    {
+      "name": "three_tabs_probe_action",
+      "value": "Validate current account (read only)"
+    },
+    {
+      "name": "three_tabs_probe_state",
+      "value": "Probe=%s; stage=%s; linked=%s; connected=%s; updates=%d; channels=%d; communities=%d; calls=%d"
+    },
+    {
+      "name": "three_tabs_audio_action",
+      "value": "Check local call audio resources"
+    },
+    {
+      "name": "three_tabs_audio_state",
+      "value": "Audio=%s; stage=%s; capturedBytes=%d; renderedBytes=%d"
+    },
+    {
+      "name": "three_tabs_self_action",
+      "value": "Create and clean up this account's empty validation resources"
+    },
+    {
+      "name": "three_tabs_self_state",
+      "value": "Self=%s; stage=%s; %s"
+    },
+    {
+      "name": "three_tabs_community_action",
+      "value": "Recheck community creation and cleanup"
+    },
+    {
+      "name": "three_tabs_status_action",
+      "value": "Post and revoke validation statuses to this account only"
+    },
+    {
+      "name": "three_tabs_status_state",
+      "value": "Status=%s; stage=%s; %s"
+    }
+  ]
+}

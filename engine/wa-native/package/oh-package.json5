@@ -1,0 +1,11 @@
+{
+  "name": "wa_native",
+  "version": "0.1.0",
+  "description": "Wharmony Rust engine for HarmonyOS",
+  "main": "Index.ets",
+  "types": "Index.d.ets",
+  "license": "GPL-3.0-only",
+  "dependencies": {
+    "libwa_native.so": "file:./src/main/cpp/types/libwa_native"
+  }
+}

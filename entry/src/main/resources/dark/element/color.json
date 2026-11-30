@@ -1,0 +1,392 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#25D366"
+    },
+    {
+      "name": "page_background",
+      "value": "#111214"
+    },
+    {
+      "name": "surface",
+      "value": "#1C1D21"
+    },
+    {
+      "name": "text_primary",
+      "value": "#F2F3F5"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#A2A4AB"
+    },
+    {
+      "name": "brand_accent",
+      "value": "#39BD8B"
+    },
+    {
+      "name": "brand_tint",
+      "value": "#173A2A"
+    },
+    {
+      "name": "text_on_accent",
+      "value": "#101114"
+    },
+    {
+      "name": "text_error",
+      "value": "#FFB4AB"
+    },
+    {
+      "name": "qr_foreground",
+      "value": "#000000"
+    },
+    {
+      "name": "qr_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "input_background",
+      "value": "#27282D"
+    },
+    {
+      "name": "chat_background",
+      "value": "#101B16"
+    },
+    {
+      "name": "chat_outgoing",
+      "value": "#164833"
+    },
+    {
+      "name": "chat_day_background",
+      "value": "#24362D"
+    },
+    {
+      "name": "chat_receipt_read",
+      "value": "#7AC8F2"
+    },
+    {
+      "name": "chat_divider",
+      "value": "#344A3E"
+    },
+    {
+      "name": "chat_pressed",
+      "value": "#294B39"
+    },
+    {
+      "name": "wallpaper_surface",
+      "value": "#161717"
+    },
+    {
+      "name": "fab_material_tint",
+      "value": "#CC279C70"
+    },
+    {
+      "name": "selected_material_tint",
+      "value": "#AA173A2A"
+    },
+    {
+      "name": "theme_blue_bubble",
+      "value": "#234B77"
+    },
+    {
+      "name": "theme_blue_background",
+      "value": "#111E30"
+    },
+    {
+      "name": "theme_blue_highlight",
+      "value": "#243B56"
+    },
+    {
+      "name": "theme_ocean_bubble",
+      "value": "#175367"
+    },
+    {
+      "name": "theme_ocean_background",
+      "value": "#101F29"
+    },
+    {
+      "name": "theme_ocean_highlight",
+      "value": "#22424B"
+    },
+    {
+      "name": "theme_graphite_bubble",
+      "value": "#3D4653"
+    },
+    {
+      "name": "theme_graphite_background",
+      "value": "#171B22"
+    },
+    {
+      "name": "theme_graphite_highlight",
+      "value": "#2B313B"
+    },
+    {
+      "name": "theme_lilac_bubble",
+      "value": "#49346B"
+    },
+    {
+      "name": "theme_lilac_background",
+      "value": "#20182E"
+    },
+    {
+      "name": "theme_lilac_highlight",
+      "value": "#332943"
+    },
+    {
+      "name": "theme_rose_bubble",
+      "value": "#663449"
+    },
+    {
+      "name": "theme_rose_background",
+      "value": "#2C1821"
+    },
+    {
+      "name": "theme_rose_highlight",
+      "value": "#462A35"
+    },
+    {
+      "name": "theme_peach_bubble",
+      "value": "#68472D"
+    },
+    {
+      "name": "theme_peach_background",
+      "value": "#2A2118"
+    },
+    {
+      "name": "theme_peach_highlight",
+      "value": "#493728"
+    },
+    {
+      "name": "theme_mint_bubble",
+      "value": "#245746"
+    },
+    {
+      "name": "theme_mint_background",
+      "value": "#12271F"
+    },
+    {
+      "name": "theme_mint_highlight",
+      "value": "#234237"
+    },
+    {
+      "name": "title_scrim",
+      "value": "#F2111214"
+    },
+    {
+      "name": "accent_blue",
+      "value": "#83B4FF"
+    },
+    {
+      "name": "accent_ocean",
+      "value": "#63D2EC"
+    },
+    {
+      "name": "accent_graphite",
+      "value": "#AEB6C2"
+    },
+    {
+      "name": "accent_lilac",
+      "value": "#C8A9FF"
+    },
+    {
+      "name": "accent_rose",
+      "value": "#FFA5C4"
+    },
+    {
+      "name": "accent_peach",
+      "value": "#FFB68A"
+    },
+    {
+      "name": "accent_mint",
+      "value": "#71D8BF"
+    },
+    {
+      "name": "settings_cover_background",
+      "value": "#1A1C1F"
+    },
+    {
+      "name": "onboarding_background",
+      "value": "#101814"
+    },
+    {
+      "name": "onboarding_surface",
+      "value": "#1B2821"
+    },
+    {
+      "name": "onboarding_primary",
+      "value": "#45D083"
+    },
+    {
+      "name": "onboarding_primary_text",
+      "value": "#082315"
+    },
+    {
+      "name": "onboarding_text",
+      "value": "#F2F7F4"
+    },
+    {
+      "name": "onboarding_secondary",
+      "value": "#B4C6BA"
+    },
+    {
+      "name": "onboarding_outline",
+      "value": "#35473B"
+    },
+    {
+      "name": "onboarding_track",
+      "value": "#2C3B32"
+    },
+    {
+      "name": "onboarding_selected",
+      "value": "#1B3728"
+    },
+    {
+      "name": "onboarding_illustration_soft",
+      "value": "#24432E"
+    },
+    {
+      "name": "onboarding_illustration_card",
+      "value": "#304933"
+    },
+    {
+      "name": "onboarding_disabled",
+      "value": "#416C52"
+    },
+    {
+      "name": "onboarding_error",
+      "value": "#FFAAA1"
+    },
+    {
+      "name": "ios_ink",
+      "value": "#F5F5F5"
+    },
+    {
+      "name": "ios_tab_selection",
+      "value": "#3A3A3C"
+    },
+    {
+      "name": "ios_tab_surface",
+      "value": "#222224"
+    },
+    {
+      "name": "ios_group_surface",
+      "value": "#1C1C1E"
+    },
+    {
+      "name": "ios_page_background",
+      "value": "#000000"
+    },
+    {
+      "name": "ios_control_surface",
+      "value": "#29292B"
+    },
+    {
+      "name": "ios_separator",
+      "value": "#333336"
+    },
+    {
+      "name": "ios_separator_ink",
+      "value": "#74747A"
+    },
+    {
+      "name": "settings_hero_scrim",
+      "value": "#99000000"
+    },
+    {
+      "name": "settings_background",
+      "value": "#000000"
+    },
+    {
+      "name": "settings_surface",
+      "value": "#1C1C1E"
+    },
+    {
+      "name": "settings_separator",
+      "value": "#38383A"
+    },
+    {
+      "name": "chat_attachment_panel",
+      "value": "#202020"
+    },
+    {
+      "name": "chat_attachment_circle",
+      "value": "#303032"
+    },
+    {
+      "name": "chat_attachment_photo",
+      "value": "#4096FF"
+    },
+    {
+      "name": "chat_attachment_location",
+      "value": "#20C99C"
+    },
+    {
+      "name": "chat_attachment_document",
+      "value": "#35A9EE"
+    },
+    {
+      "name": "chat_attachment_poll",
+      "value": "#DEB453"
+    },
+    {
+      "name": "chat_attachment_event",
+      "value": "#DB416A"
+    },
+    {
+      "name": "chat_inline_play_surface",
+      "value": "#99000000"
+    },
+    {
+      "name": "wallpaper_dim_overlay",
+      "value": "#FF000000"
+    },
+    {
+      "name": "wallpaper_fern_top",
+      "value": "#232D29"
+    },
+    {
+      "name": "wallpaper_fern_center",
+      "value": "#253B34"
+    },
+    {
+      "name": "wallpaper_fern_bottom",
+      "value": "#304843"
+    },
+    {
+      "name": "wallpaper_horizon_top",
+      "value": "#222B30"
+    },
+    {
+      "name": "wallpaper_horizon_center",
+      "value": "#233B4B"
+    },
+    {
+      "name": "wallpaper_horizon_bottom",
+      "value": "#264B5C"
+    },
+    {
+      "name": "wallpaper_clay_top",
+      "value": "#342B2A"
+    },
+    {
+      "name": "wallpaper_clay_center",
+      "value": "#45332E"
+    },
+    {
+      "name": "wallpaper_clay_bottom",
+      "value": "#583D39"
+    },
+    {
+      "name": "wallpaper_twilight_top",
+      "value": "#29273B"
+    },
+    {
+      "name": "wallpaper_twilight_center",
+      "value": "#36324B"
+    },
+    {
+      "name": "wallpaper_twilight_bottom",
+      "value": "#35445A"
+    }
+  ]
+}

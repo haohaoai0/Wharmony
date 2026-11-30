@@ -1,0 +1,116 @@
+{
+  "string": [
+    {
+      "name": "account_validation_state",
+      "value": "Native account validation: %s; passed=%d; stage=%s"
+    },
+    {
+      "name": "fixture_description",
+      "value": "仅验证已知测试图片，不连接账号。已有相册背景时停止测试。"
+    },
+    {
+      "name": "fixture_seed",
+      "value": "将已知测试图片保存到模拟器相册"
+    },
+    {
+      "name": "fixture_asset_ready",
+      "value": "测试图片已就绪，请仅选择 Wharmony_Wallpaper_Fixture_20261101。"
+    },
+    {
+      "name": "fixture_photo_verified",
+      "value": "私有副本逐字节一致，系统解码为 720 × 1280。"
+    },
+    {
+      "name": "fixture_restored",
+      "value": "已恢复原背景设置。"
+    },
+    {
+      "name": "fixture_failed",
+      "value": "验证失败或存在个人照片，未记为通过。"
+    },
+    {
+      "name": "fixture_restore",
+      "value": "恢复测试前的背景来源"
+    },
+    {
+      "name": "link_review_ready",
+      "value": "关联界面预览"
+    },
+    {
+      "name": "link_review_loading",
+      "value": "准备状态"
+    },
+    {
+      "name": "link_review_error",
+      "value": "错误状态"
+    },
+    {
+      "name": "link_review_countdown",
+      "value": "重试等待状态"
+    },
+    {
+      "name": "link_review_paused",
+      "value": "后台暂停状态"
+    },
+    {
+      "name": "link_review_unavailable",
+      "value": "不可用状态"
+    },
+    {
+      "name": "link_review_closed",
+      "value": "关联预览已返回"
+    },
+    {
+      "name": "link_review_material_state",
+      "value": "预览材质 %d；原值 %d；原生支持 %d；保存状态 %d"
+    },
+    {
+      "name": "link_review_material_thin",
+      "value": "预览最薄材质"
+    },
+    {
+      "name": "link_review_material_thick",
+      "value": "预览最厚材质"
+    },
+    {
+      "name": "link_review_material_restore",
+      "value": "还原原控件材质"
+    },
+    {
+      "name": "three_tabs_probe_action",
+      "value": "自动验证当前账号（只读）"
+    },
+    {
+      "name": "three_tabs_probe_state",
+      "value": "Probe=%s; stage=%s; linked=%s; connected=%s; updates=%d; channels=%d; communities=%d; calls=%d"
+    },
+    {
+      "name": "three_tabs_audio_action",
+      "value": "检查本机通话音频资源"
+    },
+    {
+      "name": "three_tabs_audio_state",
+      "value": "Audio=%s; stage=%s; capturedBytes=%d; renderedBytes=%d"
+    },
+    {
+      "name": "three_tabs_self_action",
+      "value": "创建并清理本账号的空白验收资源"
+    },
+    {
+      "name": "three_tabs_self_state",
+      "value": "Self=%s; stage=%s; %s"
+    },
+    {
+      "name": "three_tabs_community_action",
+      "value": "复验社群创建与清理"
+    },
+    {
+      "name": "three_tabs_status_action",
+      "value": "向本账号自己发布并撤回验收动态"
+    },
+    {
+      "name": "three_tabs_status_state",
+      "value": "Status=%s; stage=%s; %s"
+    }
+  ]
+}

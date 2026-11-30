@@ -1,0 +1,31 @@
+Wharmony
+Copyright 2026 the Wharmony contributors
+
+Wharmony as a whole is licensed under the GNU General Public License, version 3 only (GPL-3.0-only).
+See LICENSE for the full terms.
+
+Third-party attribution
+
+- HarmonyOS application template fragments include source by Huawei Device Co.,
+  Ltd., licensed under Apache-2.0. The original notices are retained. Wharmony
+  adapted the template for its application lifecycle and backup configuration.
+- The chat shell adapts HDS navigation, sidebar and material layout patterns from
+  DeepSeek Harness Harmony, Copyright (c) 2026 DeepSeek Harness Harmony
+  contributors, under the MIT License. Its license is included at
+  references/DeepSeekHarnessHarmony-LICENSE.
+- The system material implementation adapts code from HarmonyX, which is
+  licensed under Apache-2.0. The implementation is adapted for Wharmony's
+  themes and UI surfaces. The license is at references/Apache-2.0-LICENSE.
+- WhatIsIt by Abhi-Flex1 (revision 1672bcff703c9f092dd0faa24d14425e8ec85289;
+  Apache-2.0) served as an ArkUI source reference during development.
+- whatsapp-rust (https://github.com/oxidezap/whatsapp-rust) is used under the MIT
+  License and fetched through Cargo at revision
+  edaa64b68d0de24bdb6848b98a824a32e276c55c. Cargo.lock records resolved versions.
+- Dependencies retain their own licenses. Native audio uses the opus (MIT OR
+  Apache-2.0) and opusic-sys (BSD-3-Clause) packages, including the Opus codec.
+  Unicode data dependencies retain their Unicode-3.0 terms. The webpki-roots
+  certificate data is sourced from CCADB under CDLA-Permissive-2.0. Binary
+  distributions must include applicable notices and provide corresponding
+  source as required by GPL v3.
+- WhatsApp and Meta are marks of their respective owners. Wharmony is an
+  independent project.

@@ -1,0 +1,87 @@
+{
+  "module": {
+    "name": "entry_test",
+    "type": "feature",
+    "description": "$string:module_desc",
+    "mainElement": "UiReviewAbility",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ],
+    "deliveryWithInstall": true,
+    "installationFree": false,
+    "pages": "$profile:review_pages",
+    "abilities": [
+      {
+        "name": "AccountValidationAbility",
+        "srcEntry": "./ets/uiability/AccountValidationAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "UiReviewAbility",
+        "srcEntry": "./ets/uiability/UiReviewAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "OnboardingReviewAbility",
+        "srcEntry": "./ets/uiability/OnboardingReviewAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "OnboardingMotionReviewAbility",
+        "srcEntry": "./ets/uiability/OnboardingMotionReviewAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "LinkReviewAbility",
+        "srcEntry": "./ets/uiability/LinkReviewAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "WallpaperFixtureAbility",
+        "srcEntry": "./ets/uiability/WallpaperFixtureAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      },
+      {
+        "name": "ThreeTabsReviewAbility",
+        "srcEntry": "./ets/uiability/ThreeTabsReviewAbility.ets",
+        "description": "$string:ui_preview_caption",
+        "icon": "$media:layered_image",
+        "label": "$string:ui_preview_label",
+        "startWindowIcon": "$media:startIcon",
+        "startWindowBackground": "$color:start_window_background",
+        "exported": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[workspace]
+members = ["wa-engine", "wa-native"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+rust-version = "1.97"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["fs", "sync", "rt", "time"] }
+whatsapp-rust = { git = "https://github.com/oxidezap/whatsapp-rust", rev = "edaa64b68d0de24bdb6848b98a824a32e276c55c", default-features = false, features = ["sqlite-storage-bundled", "tokio-transport", "tokio-runtime", "ureq-client", "tokio-native", "passkey", "voip"] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

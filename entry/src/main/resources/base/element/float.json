@@ -1,0 +1,1040 @@
+{
+  "float": [
+    {
+      "name": "page_gutter",
+      "value": "24vp"
+    },
+    {
+      "name": "section_gap",
+      "value": "24vp"
+    },
+    {
+      "name": "content_gap",
+      "value": "12vp"
+    },
+    {
+      "name": "card_gap",
+      "value": "16vp"
+    },
+    {
+      "name": "card_radius",
+      "value": "24vp"
+    },
+    {
+      "name": "hero_size",
+      "value": "36fp"
+    },
+    {
+      "name": "heading_size",
+      "value": "20fp"
+    },
+    {
+      "name": "body_size",
+      "value": "15fp"
+    },
+    {
+      "name": "caption_size",
+      "value": "13fp"
+    },
+    {
+      "name": "brand_size",
+      "value": "25fp"
+    },
+    {
+      "name": "button_height",
+      "value": "52vp"
+    },
+    {
+      "name": "mark_size",
+      "value": "72vp"
+    },
+    {
+      "name": "content_max_width",
+      "value": "560vp"
+    },
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    {
+      "name": "qr_padding",
+      "value": "16vp"
+    },
+    {
+      "name": "qr_size",
+      "value": "224vp"
+    },
+    {
+      "name": "pairing_code_spacing",
+      "value": "3fp"
+    },
+    {
+      "name": "input_radius",
+      "value": "14vp"
+    },
+    {
+      "name": "pairing_code_size",
+      "value": "28fp"
+    },
+    {
+      "name": "chat_icon_size",
+      "value": "22fp"
+    },
+    {
+      "name": "chat_avatar_text",
+      "value": "22fp"
+    },
+    {
+      "name": "chat_avatar_size",
+      "value": "48vp"
+    },
+    {
+      "name": "chat_small_gap",
+      "value": "6vp"
+    },
+    {
+      "name": "chat_item_gap",
+      "value": "8vp"
+    },
+    {
+      "name": "chat_meta_size",
+      "value": "12fp"
+    },
+    {
+      "name": "chat_bubble_radius",
+      "value": "18vp"
+    },
+    {
+      "name": "chat_message_size",
+      "value": "16fp"
+    },
+    {
+      "name": "chat_bubble_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_input_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_send_size",
+      "value": "40vp"
+    },
+    {
+      "name": "chat_composer_radius",
+      "value": "28vp"
+    },
+    {
+      "name": "chat_hairline",
+      "value": "0.5vp"
+    },
+    {
+      "name": "chat_thread_max_width",
+      "value": "840vp"
+    },
+    {
+      "name": "chat_page_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_list_top",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_empty_padding",
+      "value": "32vp"
+    },
+    {
+      "name": "chat_action_height",
+      "value": "48vp"
+    },
+    {
+      "name": "chat_row_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_row_gap",
+      "value": "14vp"
+    },
+    {
+      "name": "chat_title_size",
+      "value": "17fp"
+    },
+    {
+      "name": "chat_badge_size",
+      "value": "22vp"
+    },
+    {
+      "name": "chat_row_min_height",
+      "value": "80vp"
+    },
+    {
+      "name": "chat_empty_icon_size",
+      "value": "44fp"
+    },
+    {
+      "name": "chat_form_max_width",
+      "value": "560vp"
+    },
+    {
+      "name": "wallpaper_card_radius",
+      "value": "16vp"
+    },
+    {
+      "name": "wallpaper_card_inset",
+      "value": "2vp"
+    },
+    {
+      "name": "wallpaper_min_column",
+      "value": "108vp"
+    },
+    {
+      "name": "chrome_benefit_icon",
+      "value": "24fp"
+    },
+    {
+      "name": "chrome_channel_hero_height",
+      "value": "108vp"
+    },
+    {
+      "name": "chrome_channel_icon",
+      "value": "36fp"
+    },
+    {
+      "name": "chrome_control_size",
+      "value": "40vp"
+    },
+    {
+      "name": "chrome_fab_icon",
+      "value": "24fp"
+    },
+    {
+      "name": "chrome_fab_size",
+      "value": "56vp"
+    },
+    {
+      "name": "chrome_filter_height",
+      "value": "34vp"
+    },
+    {
+      "name": "chrome_hero_size",
+      "value": "164vp"
+    },
+    {
+      "name": "chrome_label_gap",
+      "value": "4vp"
+    },
+    {
+      "name": "chrome_page_margin",
+      "value": "16vp"
+    },
+    {
+      "name": "chrome_palette_dot",
+      "value": "28vp"
+    },
+    {
+      "name": "chrome_preview_bubble_height",
+      "value": "24vp"
+    },
+    {
+      "name": "chrome_preview_check",
+      "value": "26fp"
+    },
+    {
+      "name": "chrome_preview_radius",
+      "value": "8vp"
+    },
+    {
+      "name": "chrome_profile_avatar",
+      "value": "144vp"
+    },
+    {
+      "name": "chrome_profile_symbol",
+      "value": "64fp"
+    },
+    {
+      "name": "chrome_row_icon_width",
+      "value": "32vp"
+    },
+    {
+      "name": "chrome_settings_row_height",
+      "value": "68vp"
+    },
+    {
+      "name": "chrome_sheet_padding",
+      "value": "24vp"
+    },
+    {
+      "name": "chrome_small_control",
+      "value": "28vp"
+    },
+    {
+      "name": "chrome_status_editor_height",
+      "value": "184vp"
+    },
+    {
+      "name": "chrome_status_plus",
+      "value": "24fp"
+    },
+    {
+      "name": "chrome_theme_height",
+      "value": "144vp"
+    },
+    {
+      "name": "chrome_theme_width",
+      "value": "104vp"
+    },
+    {
+      "name": "chrome_fab_radius",
+      "value": "28vp"
+    },
+    {
+      "name": "chrome_settings_avatar",
+      "value": "96vp"
+    },
+    {
+      "name": "chrome_settings_avatar_symbol",
+      "value": "44fp"
+    },
+    {
+      "name": "settings_cover_content_height",
+      "value": "120vp"
+    },
+    {
+      "name": "settings_header_avatar",
+      "value": "128vp"
+    },
+    {
+      "name": "settings_status_height",
+      "value": "40vp"
+    },
+    {
+      "name": "settings_status_gap",
+      "value": "8vp"
+    },
+    {
+      "name": "settings_avatar_border",
+      "value": "3vp"
+    },
+    {
+      "name": "settings_account_name_size",
+      "value": "24fp"
+    },
+    {
+      "name": "settings_official_row_height",
+      "value": "76vp"
+    },
+    {
+      "name": "chat_bubble_tail_radius",
+      "value": "4vp"
+    },
+    {
+      "name": "chrome_title_height",
+      "value": "56vp"
+    },
+    {
+      "name": "chrome_root_bar_height",
+      "value": "56vp"
+    },
+    {
+      "name": "chrome_root_bar_gap",
+      "value": "8vp"
+    },
+    {
+      "name": "chrome_chat_tools_height",
+      "value": "112vp"
+    },
+    {
+      "name": "chrome_filter_tools_height",
+      "value": "52vp"
+    },
+    {
+      "name": "chrome_search_tools_height",
+      "value": "60vp"
+    },
+    {
+      "name": "chrome_form_top_gap",
+      "value": "20vp"
+    },
+    {
+      "name": "chrome_list_bottom_gap",
+      "value": "88vp"
+    },
+    {
+      "name": "chat_selection_border",
+      "value": "2vp"
+    },
+    {
+      "name": "chat_wallpaper_alpha",
+      "value": "0.08"
+    },
+    {
+      "name": "onboarding_page_max_width_vp",
+      "value": "520vp"
+    },
+    {
+      "name": "onboarding_page_gutter_vp",
+      "value": "24vp"
+    },
+    {
+      "name": "onboarding_header_top_vp",
+      "value": "8vp"
+    },
+    {
+      "name": "onboarding_header_bottom_vp",
+      "value": "12vp"
+    },
+    {
+      "name": "onboarding_header_control_vp",
+      "value": "40vp"
+    },
+    {
+      "name": "onboarding_back_icon_fp",
+      "value": "20fp"
+    },
+    {
+      "name": "onboarding_progress_height_vp",
+      "value": "3vp"
+    },
+    {
+      "name": "onboarding_progress_gap_vp",
+      "value": "16vp"
+    },
+    {
+      "name": "onboarding_content_top_vp",
+      "value": "26vp"
+    },
+    {
+      "name": "onboarding_content_bottom_vp",
+      "value": "28vp"
+    },
+    {
+      "name": "onboarding_section_gap_vp",
+      "value": "24vp"
+    },
+    {
+      "name": "onboarding_text_gap_vp",
+      "value": "14vp"
+    },
+    {
+      "name": "onboarding_small_gap_vp",
+      "value": "8vp"
+    },
+    {
+      "name": "onboarding_title_fp",
+      "value": "27fp"
+    },
+    {
+      "name": "onboarding_body_fp",
+      "value": "15fp"
+    },
+    {
+      "name": "onboarding_caption_fp",
+      "value": "13fp"
+    },
+    {
+      "name": "onboarding_button_fp",
+      "value": "16fp"
+    },
+    {
+      "name": "onboarding_button_height_vp",
+      "value": "52vp"
+    },
+    {
+      "name": "onboarding_button_radius_vp",
+      "value": "26vp"
+    },
+    {
+      "name": "onboarding_footer_top_vp",
+      "value": "16vp"
+    },
+    {
+      "name": "onboarding_footer_bottom_vp",
+      "value": "18vp"
+    },
+    {
+      "name": "onboarding_card_padding_vp",
+      "value": "16vp"
+    },
+    {
+      "name": "onboarding_card_radius_vp",
+      "value": "20vp"
+    },
+    {
+      "name": "onboarding_card_border_vp",
+      "value": "1vp"
+    },
+    {
+      "name": "onboarding_choice_gap_vp",
+      "value": "12vp"
+    },
+    {
+      "name": "onboarding_illustration_height_vp",
+      "value": "196vp"
+    },
+    {
+      "name": "onboarding_illustration_circle_vp",
+      "value": "156vp"
+    },
+    {
+      "name": "onboarding_illustration_card_width_vp",
+      "value": "112vp"
+    },
+    {
+      "name": "onboarding_illustration_card_height_vp",
+      "value": "84vp"
+    },
+    {
+      "name": "onboarding_illustration_card_radius_vp",
+      "value": "25vp"
+    },
+    {
+      "name": "onboarding_illustration_icon_fp",
+      "value": "64fp"
+    },
+    {
+      "name": "onboarding_illustration_dot_vp",
+      "value": "22vp"
+    },
+    {
+      "name": "onboarding_illustration_offset_vp",
+      "value": "44vp"
+    },
+    {
+      "name": "onboarding_choice_min_height_vp",
+      "value": "212vp"
+    },
+    {
+      "name": "onboarding_choice_title_fp",
+      "value": "18fp"
+    },
+    {
+      "name": "onboarding_preview_height_vp",
+      "value": "118vp"
+    },
+    {
+      "name": "onboarding_preview_padding_vp",
+      "value": "8vp"
+    },
+    {
+      "name": "onboarding_preview_gap_vp",
+      "value": "6vp"
+    },
+    {
+      "name": "onboarding_preview_radius_vp",
+      "value": "12vp"
+    },
+    {
+      "name": "onboarding_preview_brand_fp",
+      "value": "11fp"
+    },
+    {
+      "name": "onboarding_preview_avatar_vp",
+      "value": "13vp"
+    },
+    {
+      "name": "onboarding_preview_line_vp",
+      "value": "4vp"
+    },
+    {
+      "name": "onboarding_preview_short_line_vp",
+      "value": "3vp"
+    },
+    {
+      "name": "onboarding_preview_tab_dot_vp",
+      "value": "6vp"
+    },
+    {
+      "name": "onboarding_preview_tab_padding_vp",
+      "value": "5vp"
+    },
+    {
+      "name": "onboarding_selection_icon_fp",
+      "value": "17fp"
+    },
+    {
+      "name": "ios_tab_gap",
+      "value": "0vp"
+    },
+    {
+      "name": "ios_tab_label_gap",
+      "value": "1vp"
+    },
+    {
+      "name": "ios_tab_icon_size",
+      "value": "24fp"
+    },
+    {
+      "name": "ios_tab_selection_width",
+      "value": "54vp"
+    },
+    {
+      "name": "ios_tab_selection_height",
+      "value": "32vp"
+    },
+    {
+      "name": "ios_tab_selection_radius",
+      "value": "20vp"
+    },
+    {
+      "name": "ios_tab_label_size",
+      "value": "10fp"
+    },
+    {
+      "name": "ios_tab_bar_height",
+      "value": "64vp"
+    },
+    {
+      "name": "ios_tab_inner_margin",
+      "value": "3vp"
+    },
+    {
+      "name": "ios_tab_bar_radius",
+      "value": "36vp"
+    },
+    {
+      "name": "ios_tab_side_margin",
+      "value": "20vp"
+    },
+    {
+      "name": "ios_tab_outer_gap",
+      "value": "6vp"
+    },
+    {
+      "name": "ios_tab_max_width",
+      "value": "520vp"
+    },
+    {
+      "name": "ios_profile_gap",
+      "value": "12vp"
+    },
+    {
+      "name": "ios_profile_about_size",
+      "value": "14fp"
+    },
+    {
+      "name": "ios_group_margin",
+      "value": "20vp"
+    },
+    {
+      "name": "ios_group_radius",
+      "value": "20vp"
+    },
+    {
+      "name": "ios_profile_initial_size",
+      "value": "44fp"
+    },
+    {
+      "name": "ios_profile_avatar_size",
+      "value": "112vp"
+    },
+    {
+      "name": "ios_profile_name_size",
+      "value": "27fp"
+    },
+    {
+      "name": "ios_profile_top_gap",
+      "value": "12vp"
+    },
+    {
+      "name": "ios_group_gap",
+      "value": "22vp"
+    },
+    {
+      "name": "ios_settings_icon_gap",
+      "value": "14vp"
+    },
+    {
+      "name": "ios_settings_icon_size",
+      "value": "22fp"
+    },
+    {
+      "name": "ios_settings_icon_width",
+      "value": "26vp"
+    },
+    {
+      "name": "ios_settings_text_size",
+      "value": "16fp"
+    },
+    {
+      "name": "ios_settings_row_height",
+      "value": "48vp"
+    },
+    {
+      "name": "ios_settings_row_gap",
+      "value": "10vp"
+    },
+    {
+      "name": "ios_settings_divider_inset",
+      "value": "60vp"
+    },
+    {
+      "name": "ios_chat_separator_inset",
+      "value": "74vp"
+    },
+    {
+      "name": "ios_header_icon_size",
+      "value": "22fp"
+    },
+    {
+      "name": "ios_header_control",
+      "value": "40vp"
+    },
+    {
+      "name": "ios_header_action_gap",
+      "value": "10vp"
+    },
+    {
+      "name": "ios_header_row_height",
+      "value": "48vp"
+    },
+    {
+      "name": "ios_compact_title_size",
+      "value": "18fp"
+    },
+    {
+      "name": "ios_large_title_size",
+      "value": "34fp"
+    },
+    {
+      "name": "ios_large_title_height",
+      "value": "52vp"
+    },
+    {
+      "name": "ios_search_height",
+      "value": "44vp"
+    },
+    {
+      "name": "ios_bubble_radius",
+      "value": "18vp"
+    },
+    {
+      "name": "ios_bubble_tail_radius",
+      "value": "5vp"
+    },
+    {
+      "name": "ios_input_radius",
+      "value": "24vp"
+    },
+    {
+      "name": "ios_composer_icon",
+      "value": "28fp"
+    },
+    {
+      "name": "ios_input_icon_size",
+      "value": "40vp"
+    },
+    {
+      "name": "link_instruction_gap_vp",
+      "value": "12vp"
+    },
+    {
+      "name": "link_step_size_vp",
+      "value": "25vp"
+    },
+    {
+      "name": "link_qr_padding_vp",
+      "value": "16vp"
+    },
+    {
+      "name": "link_code_height_vp",
+      "value": "72vp"
+    },
+    {
+      "name": "link_code_size_fp",
+      "value": "32fp"
+    },
+    {
+      "name": "link_code_min_size_fp",
+      "value": "18fp"
+    },
+    {
+      "name": "link_code_spacing_vp",
+      "value": "3vp"
+    },
+    {
+      "name": "link_loading_size_vp",
+      "value": "22vp"
+    },
+    {
+      "name": "link_status_icon_fp",
+      "value": "20fp"
+    },
+    {
+      "name": "link_footer_size_fp",
+      "value": "12fp"
+    },
+    {
+      "name": "onboarding_motion_enter_ms",
+      "value": "420"
+    },
+    {
+      "name": "onboarding_motion_cycle_ms",
+      "value": "2200"
+    },
+    {
+      "name": "onboarding_motion_signal_ms",
+      "value": "820"
+    },
+    {
+      "name": "onboarding_motion_page_ms",
+      "value": "320"
+    },
+    {
+      "name": "onboarding_motion_slide_vp",
+      "value": "36vp"
+    },
+    {
+      "name": "onboarding_motion_swipe_vp",
+      "value": "64vp"
+    },
+    {
+      "name": "onboarding_motion_lift_vp",
+      "value": "8vp"
+    },
+    {
+      "name": "onboarding_illustration_ring_vp",
+      "value": "178vp"
+    },
+    {
+      "name": "onboarding_illustration_typing_vp",
+      "value": "6vp"
+    },
+    {
+      "name": "onboarding_illustration_badge_fp",
+      "value": "13fp"
+    },
+    {
+      "name": "chat_title_leading_vp",
+      "value": "72vp"
+    },
+    {
+      "name": "chat_title_trailing_vp",
+      "value": "64vp"
+    },
+    {
+      "name": "settings_placeholder_disc_vp",
+      "value": "180vp"
+    },
+    {
+      "name": "settings_page_margin",
+      "value": "16vp"
+    },
+    {
+      "name": "settings_group_radius",
+      "value": "18vp"
+    },
+    {
+      "name": "settings_row_height",
+      "value": "50vp"
+    },
+    {
+      "name": "settings_row_inset",
+      "value": "16vp"
+    },
+    {
+      "name": "settings_row_vertical_inset",
+      "value": "12vp"
+    },
+    {
+      "name": "settings_row_gap",
+      "value": "12vp"
+    },
+    {
+      "name": "settings_row_text_size",
+      "value": "16fp"
+    },
+    {
+      "name": "settings_value_size",
+      "value": "15fp"
+    },
+    {
+      "name": "settings_check_size",
+      "value": "19fp"
+    },
+    {
+      "name": "settings_caption_size",
+      "value": "12fp"
+    },
+    {
+      "name": "settings_caption_gap",
+      "value": "8vp"
+    },
+    {
+      "name": "settings_group_gap",
+      "value": "24vp"
+    },
+    {
+      "name": "settings_separator_width",
+      "value": "0.5vp"
+    },
+    {
+      "name": "settings_nav_title_size",
+      "value": "17fp"
+    },
+    {
+      "name": "settings_title_side_inset",
+      "value": "56vp"
+    },
+    {
+      "name": "settings_hero_disc",
+      "value": "80vp"
+    },
+    {
+      "name": "settings_hero_icon",
+      "value": "42fp"
+    },
+    {
+      "name": "settings_hero_title_size",
+      "value": "22fp"
+    },
+    {
+      "name": "settings_hero_gap",
+      "value": "14vp"
+    },
+    {
+      "name": "settings_hero_inset",
+      "value": "20vp"
+    },
+    {
+      "name": "settings_profile_avatar",
+      "value": "112vp"
+    },
+    {
+      "name": "settings_preview_width",
+      "value": "98vp"
+    },
+    {
+      "name": "settings_preview_height",
+      "value": "166vp"
+    },
+    {
+      "name": "settings_preview_radius",
+      "value": "14vp"
+    },
+    {
+      "name": "settings_swatch_size",
+      "value": "48vp"
+    },
+    {
+      "name": "settings_swatch_gap",
+      "value": "20vp"
+    },
+    {
+      "name": "settings_storage_value_size",
+      "value": "32fp"
+    },
+    {
+      "name": "settings_qr_card_inset",
+      "value": "28vp"
+    },
+    {
+      "name": "settings_field_height",
+      "value": "52vp"
+    },
+    {
+      "name": "chat_attachment_icon",
+      "value": "30vp"
+    },
+    {
+      "name": "chat_event_description_height",
+      "value": "104vp"
+    },
+    {
+      "name": "chat_map_height",
+      "value": "220vp"
+    },
+    {
+      "name": "chat_media_preview_height",
+      "value": "220vp"
+    },
+    {
+      "name": "chat_voice_player_height",
+      "value": "72vp"
+    },
+    {
+      "name": "conversation_info_avatar",
+      "value": "96vp"
+    },
+    {
+      "name": "conversation_media_icon",
+      "value": "32vp"
+    },
+    {
+      "name": "chat_attachment_panel_height",
+      "value": "300vp"
+    },
+    {
+      "name": "chat_attachment_panel_radius",
+      "value": "28vp"
+    },
+    {
+      "name": "chat_attachment_circle",
+      "value": "48vp"
+    },
+    {
+      "name": "chat_attachment_label_gap",
+      "value": "8vp"
+    },
+    {
+      "name": "chat_attachment_label_size",
+      "value": "13fp"
+    },
+    {
+      "name": "chat_attachment_row_gap",
+      "value": "18vp"
+    },
+    {
+      "name": "chat_attachment_menu_padding",
+      "value": "12vp"
+    },
+    {
+      "name": "chat_attachment_header_height",
+      "value": "60vp"
+    },
+    {
+      "name": "chat_composer_min_height",
+      "value": "44vp"
+    },
+    {
+      "name": "chat_attachment_page_title",
+      "value": "20fp"
+    },
+    {
+      "name": "chat_inline_media_width",
+      "value": "260vp"
+    },
+    {
+      "name": "chat_inline_sticker_width",
+      "value": "140vp"
+    },
+    {
+      "name": "chat_inline_audio_height",
+      "value": "64vp"
+    },
+    {
+      "name": "chat_inline_placeholder_icon",
+      "value": "48fp"
+    },
+    {
+      "name": "chat_inline_play_size",
+      "value": "48vp"
+    },
+    {
+      "name": "wallpaper_dim_preview_height",
+      "value": "160vp"
+    },
+    {
+      "name": "call_preview_width",
+      "value": "96vp"
+    },
+    {
+      "name": "call_preview_height",
+      "value": "128vp"
+    },
+    {
+      "name": "home_media_height",
+      "value": "280vp"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "whatsappRust": {
+    "repository": "https://github.com/oxidezap/whatsapp-rust",
+    "revision": "edaa64b68d0de24bdb6848b98a824a32e276c55c",
+    "declaredVersion": "0.7.0"
+  },
+  "whatIsIt": {
+    "repository": "https://github.com/Abhi-Flex1/WhatIsIt",
+    "revision": "1672bcff703c9f092dd0faa24d14425e8ec85289",
+    "role": "ArkUI source reference"
+  },
+  "referenceProject": "UniClipboardHarmonyOS",
+  "rustToolchain": "1.97.0",
+  "ohosRsCli": "1.4.2",
+  "nativeSdk": "26.0.0.105"
+}

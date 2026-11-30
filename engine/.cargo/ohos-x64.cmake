@@ -1,0 +1,3 @@
+# Used only for native codec dependencies, with the same SDK as ohrs.
+set(OHOS_ARCH x86_64 CACHE STRING "HarmonyOS ABI" FORCE)
+include("$ENV{OHOS_NDK_HOME}/native/build/cmake/ohos.toolchain.cmake")

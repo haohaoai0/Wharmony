@@ -1,0 +1,11 @@
+{
+  "src": [
+    "pages/UiReview",
+    "pages/WallpaperFixture",
+    "pages/OnboardingReview",
+    "pages/LinkReview",
+    "pages/OnboardingMotionReview",
+    "pages/AccountValidation",
+    "pages/ThreeTabsReview"
+  ]
+}

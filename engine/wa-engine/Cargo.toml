@@ -1,0 +1,16 @@
+[package]
+name = "wa-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Wharmony local WhatsApp engine and persistence boundary"
+
+[dependencies]
+tokio.workspace = true
+whatsapp-rust.workspace = true
+diesel = { version = "=2.3.14", default-features = false, features = ["sqlite"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.10"
+sha2 = "=0.11.0"

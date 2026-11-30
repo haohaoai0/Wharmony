@@ -1,0 +1,3632 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Wharmony native HarmonyOS messaging client"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Wharmony"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Wharmony"
+    },
+    {
+      "name": "brand_name",
+      "value": "Wharmony"
+    },
+    {
+      "name": "welcome_title",
+      "value": "Stay close, naturally."
+    },
+    {
+      "name": "welcome_subtitle",
+      "value": "Keep in touch with familiar people on HarmonyOS."
+    },
+    {
+      "name": "connect_title",
+      "value": "Link your WhatsApp account"
+    },
+    {
+      "name": "connect_description",
+      "value": "Connect your existing account using Linked devices on your phone. Your session will run on this device."
+    },
+    {
+      "name": "link_device",
+      "value": "Link a device"
+    },
+    {
+      "name": "initializing",
+      "value": "Preparing local data…"
+    },
+    {
+      "name": "initialization_failed",
+      "value": "Could not initialize local data"
+    },
+    {
+      "name": "retry",
+      "value": "Retry"
+    },
+    {
+      "name": "privacy_caption",
+      "value": "Local session · Native interface"
+    },
+    {
+      "name": "development_caption",
+      "value": "Wharmony 0.1.0 · Development preview"
+    },
+    {
+      "name": "initializing_description",
+      "value": "Opening account data on this device."
+    },
+    {
+      "name": "status_connected",
+      "value": "Account linked · Connected"
+    },
+    {
+      "name": "status_error",
+      "value": "Connection needs attention"
+    },
+    {
+      "name": "status_connecting",
+      "value": "Connecting to WhatsApp…"
+    },
+    {
+      "name": "status_linked_offline",
+      "value": "Account linked · Offline"
+    },
+    {
+      "name": "status_waiting_qr",
+      "value": "Waiting for your phone to scan"
+    },
+    {
+      "name": "status_waiting_code",
+      "value": "Waiting for your phone to enter the code"
+    },
+    {
+      "name": "status_pairing",
+      "value": "Verifying device link…"
+    },
+    {
+      "name": "status_logged_out",
+      "value": "Link expired. Link this device again"
+    },
+    {
+      "name": "status_disconnected",
+      "value": "Disconnected"
+    },
+    {
+      "name": "status_ready",
+      "value": "Ready to link your account"
+    },
+    {
+      "name": "linked_description",
+      "value": "WhatsApp has authenticated this device. Manage this session in Linked devices on your primary phone."
+    },
+    {
+      "name": "chat_not_available",
+      "value": "Chat lists, messaging and calls are not implemented yet."
+    },
+    {
+      "name": "restore_connection",
+      "value": "Reconnect"
+    },
+    {
+      "name": "qr_instructions",
+      "value": "On your primary phone, open WhatsApp → Settings or Menu → Linked devices → Link a device, then scan this QR code."
+    },
+    {
+      "name": "phone_code_instructions",
+      "value": "In Linked devices on your primary phone, choose Link with phone number, enter the code above and confirm on your phone."
+    },
+    {
+      "name": "pairing_wait_description",
+      "value": "Waiting for linking information from WhatsApp. Keep this page open and confirm on your primary phone."
+    },
+    {
+      "name": "phone_number_description",
+      "value": "Enter your full WhatsApp phone number with the country calling code. Use digits only, without +."
+    },
+    {
+      "name": "phone_number_placeholder",
+      "value": "Country calling code + phone number"
+    },
+    {
+      "name": "request_pairing_code",
+      "value": "Get pairing code"
+    },
+    {
+      "name": "use_qr",
+      "value": "Link with a QR code"
+    },
+    {
+      "name": "use_phone_number",
+      "value": "Link with a phone number"
+    },
+    {
+      "name": "pairing_secret_caption",
+      "value": "QR and pairing codes can link your account. Only use them on your own primary phone. They are cleared when you leave this page."
+    },
+    {
+      "name": "cancel_pairing",
+      "value": "Cancel linking"
+    },
+    {
+      "name": "pairing_unavailable",
+      "value": "This engine does not support account linking. Install a version with the complete native engine."
+    },
+    {
+      "name": "local_storage_development",
+      "value": "Development testing: account sessions are stored on this device. The local database is not encrypted yet. Use test accounts only."
+    },
+    {
+      "name": "process_delivery_caption",
+      "value": "The connection stops when the app process ends. Background message delivery is not guaranteed."
+    },
+    {
+      "name": "error_phone_number",
+      "value": "Enter a valid phone number including its country calling code, using 7–15 digits only."
+    },
+    {
+      "name": "error_pairing_timeout",
+      "value": "Linking information has expired. Request a new QR or pairing code."
+    },
+    {
+      "name": "error_connection",
+      "value": "Could not connect to WhatsApp. Check your network and retry."
+    },
+    {
+      "name": "error_pairing",
+      "value": "WhatsApp could not complete this link. Retry and confirm on your primary phone."
+    },
+    {
+      "name": "status_requesting_pairing_code",
+      "value": "Requesting a linking code…"
+    },
+    {
+      "name": "error_pairing_code_request_timeout",
+      "value": "The linking code request timed out. Check that this device can reach WhatsApp, then retry."
+    },
+    {
+      "name": "error_pairing_code_request_failed",
+      "value": "Could not obtain a linking code. Try again later or link with a QR code."
+    },
+    {
+      "name": "error_pairing_bad_request",
+      "value": "WhatsApp rejected this linking request (400). Check the number and country code. Frequent requests can also cause this error; wait before retrying."
+    },
+    {
+      "name": "error_pairing_forbidden",
+      "value": "WhatsApp refused this phone-number link (403). Check the account on your primary phone or link with a QR code."
+    },
+    {
+      "name": "error_pairing_rate_limit",
+      "value": "Linking codes have been requested too often (429). Wait for the countdown before retrying."
+    },
+    {
+      "name": "error_pairing_feature_unavailable",
+      "value": "WhatsApp has not enabled phone-number linking for this account (452). Link with a QR code instead."
+    },
+    {
+      "name": "link_error_reference",
+      "value": "Error code: %s"
+    },
+    {
+      "name": "error_passkey",
+      "value": "This account requires passkey authentication. This version does not support it yet and cannot complete this link."
+    },
+    {
+      "name": "error_abi",
+      "value": "The native engine version does not match. Reinstall the complete app."
+    },
+    {
+      "name": "error_closed",
+      "value": "The connection engine has closed. Retry to reconnect."
+    },
+    {
+      "name": "error_qr_size",
+      "value": "The returned QR code exceeds the display limit. Retry or link with your phone number."
+    },
+    {
+      "name": "error_background",
+      "value": "Return to the app to restart account linking."
+    },
+    {
+      "name": "error_service",
+      "value": "The account service could not complete this operation. Please retry."
+    },
+    {
+      "name": "error_not_initialized",
+      "value": "The account service is not initialized yet. Please retry."
+    },
+    {
+      "name": "error_account_in_use",
+      "value": "The engine is using another account store. Restart the app."
+    },
+    {
+      "name": "error_account_closing",
+      "value": "The account connection is closing. Retry shortly."
+    },
+    {
+      "name": "server_rejection_reason",
+      "value": "WhatsApp server rejection code"
+    },
+    {
+      "name": "error_connection_timeout",
+      "value": "The WhatsApp connection timed out. Check your network and retry."
+    },
+    {
+      "name": "error_handshake",
+      "value": "Could not establish a secure WhatsApp connection. Retry later."
+    },
+    {
+      "name": "error_version_resolution",
+      "value": "Could not retrieve the WhatsApp service version. Check your network and retry."
+    },
+    {
+      "name": "error_account_banned",
+      "value": "WhatsApp has temporarily restricted this account. Check your primary phone and wait for the restriction to end."
+    },
+    {
+      "name": "error_multidevice",
+      "value": "Update WhatsApp on your primary phone, then scan again using Linked devices."
+    },
+    {
+      "name": "error_client_outdated",
+      "value": "WhatsApp no longer supports this client protocol version. Update the app before linking."
+    },
+    {
+      "name": "error_session_replaced",
+      "value": "Another session replaced this device connection. Check Linked devices on your primary phone."
+    },
+    {
+      "name": "error_app_state_sync",
+      "value": "The account is authenticated, but initial data synchronization is incomplete. Messaging is not available yet."
+    },
+    {
+      "name": "error_logged_out",
+      "value": "WhatsApp logged this device out. Link it again using your primary phone."
+    },
+    {
+      "name": "error_already_linked",
+      "value": "This device is already linked to an account. Reconnect instead."
+    },
+    {
+      "name": "retry_after_seconds",
+      "value": "Please retry in %d seconds."
+    },
+    {
+      "name": "error_pairing_identity",
+      "value": "Device identity verification failed after scanning. Linking did not complete. Report the error code below."
+    },
+    {
+      "name": "error_pairing_decode",
+      "value": "Could not process the device identity response after scanning. Linking did not complete. Report the error code below."
+    },
+    {
+      "name": "error_diagnostic_code",
+      "value": "Error code: %s"
+    },
+    {
+      "name": "chats_title",
+      "value": "Chats"
+    },
+    {
+      "name": "all_chats",
+      "value": "All chats"
+    },
+    {
+      "name": "unread_chats",
+      "value": "Unread"
+    },
+    {
+      "name": "group_chats",
+      "value": "Groups"
+    },
+    {
+      "name": "chat_connected",
+      "value": "Connected"
+    },
+    {
+      "name": "chat_offline",
+      "value": "Offline"
+    },
+    {
+      "name": "chat_reconnect",
+      "value": "Reconnect"
+    },
+    {
+      "name": "chat_reconnecting",
+      "value": "Connecting…"
+    },
+    {
+      "name": "account_and_about",
+      "value": "Account and about"
+    },
+    {
+      "name": "chat_development_badge",
+      "value": "Local engine · Development build"
+    },
+    {
+      "name": "search_chats",
+      "value": "Search chats"
+    },
+    {
+      "name": "new_conversation",
+      "value": "New chat"
+    },
+    {
+      "name": "draft_prefix",
+      "value": "Draft: %s"
+    },
+    {
+      "name": "unread_many",
+      "value": "99+"
+    },
+    {
+      "name": "conversation_no_messages",
+      "value": "No messages yet"
+    },
+    {
+      "name": "chats_empty_title",
+      "value": "Start a conversation"
+    },
+    {
+      "name": "chats_empty_description",
+      "value": "Incoming messages and future history sync will appear here. Start a chat with a country code and phone number."
+    },
+    {
+      "name": "no_matching_chats",
+      "value": "No matching chats"
+    },
+    {
+      "name": "chat_load_failed",
+      "value": "Could not load chats. Tap to retry"
+    },
+    {
+      "name": "load_more_chats",
+      "value": "Load more chats"
+    },
+    {
+      "name": "new_chat_description",
+      "value": "Enter the country code and WhatsApp phone number."
+    },
+    {
+      "name": "new_chat_phone_placeholder",
+      "value": "For example: +1 202 555 0123"
+    },
+    {
+      "name": "new_chat_failed",
+      "value": "Could not open the chat. Check the number and local engine."
+    },
+    {
+      "name": "open_conversation",
+      "value": "Open chat"
+    },
+    {
+      "name": "new_chat_no_send",
+      "value": "Opening a chat sends no messages. Registration is checked by the server when sending."
+    },
+    {
+      "name": "message_input_placeholder",
+      "value": "Message"
+    },
+    {
+      "name": "send_message",
+      "value": "Send message"
+    },
+    {
+      "name": "loading_messages",
+      "value": "Loading…"
+    },
+    {
+      "name": "load_older_messages",
+      "value": "Load earlier messages"
+    },
+    {
+      "name": "thread_empty",
+      "value": "No local messages yet. Send a text message or wait for an incoming message."
+    },
+    {
+      "name": "chat_operation_failed",
+      "value": "Operation failed. Tap to reload; your draft is kept"
+    },
+    {
+      "name": "draft_save_failed",
+      "value": "Could not save draft. Tap to retry"
+    },
+    {
+      "name": "jump_to_latest",
+      "value": "Latest messages ↓"
+    },
+    {
+      "name": "retry_same_message",
+      "value": "Retry this message"
+    },
+    {
+      "name": "chat_text_scope",
+      "value": "Text chat is available. Images, voice, files and calls are not supported yet."
+    },
+    {
+      "name": "chat_read_scope",
+      "value": "Opening a chat only clears the local unread badge. No read receipt is sent. Group receipt states do not mean every member has received or read a message."
+    },
+    {
+      "name": "message_image",
+      "value": "Image · Viewing unavailable"
+    },
+    {
+      "name": "message_video",
+      "value": "Video · Viewing unavailable"
+    },
+    {
+      "name": "message_audio",
+      "value": "Voice · Playback unavailable"
+    },
+    {
+      "name": "message_document",
+      "value": "File · Download unavailable"
+    },
+    {
+      "name": "message_sticker",
+      "value": "Sticker · Viewing unavailable"
+    },
+    {
+      "name": "message_contact",
+      "value": "Contact · Viewing unavailable"
+    },
+    {
+      "name": "message_location",
+      "value": "Location · Viewing unavailable"
+    },
+    {
+      "name": "message_disappearing",
+      "value": "Disappearing message · Content not saved"
+    },
+    {
+      "name": "message_view_once",
+      "value": "View once · Content not saved"
+    },
+    {
+      "name": "message_unsupported",
+      "value": "Unsupported message type"
+    },
+    {
+      "name": "status_queued",
+      "value": "Queued"
+    },
+    {
+      "name": "status_submitting",
+      "value": "Sending"
+    },
+    {
+      "name": "status_submitted",
+      "value": "Submitted"
+    },
+    {
+      "name": "status_acknowledged",
+      "value": "Server accepted"
+    },
+    {
+      "name": "status_delivered",
+      "value": "Delivery receipt"
+    },
+    {
+      "name": "status_read",
+      "value": "Read receipt"
+    },
+    {
+      "name": "status_synced",
+      "value": "Synced from another device"
+    },
+    {
+      "name": "status_failed",
+      "value": "Rejected"
+    },
+    {
+      "name": "status_unknown",
+      "value": "Send outcome unknown"
+    },
+    {
+      "name": "choose_conversation",
+      "value": "Choose a chat to continue the conversation."
+    },
+    {
+      "name": "thread_offline",
+      "value": "Offline. New messages will be queued on this device."
+    },
+    {
+      "name": "chat_wallpaper",
+      "value": "Chat wallpaper"
+    },
+    {
+      "name": "wallpaper_scope",
+      "value": "Applies throughout the app. Only visible to you."
+    },
+    {
+      "name": "wallpaper_preview",
+      "value": "Wallpaper preview"
+    },
+    {
+      "name": "wallpaper_apply",
+      "value": "Apply wallpaper"
+    },
+    {
+      "name": "wallpaper_applied",
+      "value": "Chat wallpaper updated"
+    },
+    {
+      "name": "wallpaper_save_failed",
+      "value": "Could not save. Please retry."
+    },
+    {
+      "name": "wallpaper_default",
+      "value": "Geometric pattern"
+    },
+    {
+      "name": "wallpaper_none",
+      "value": "Solid background"
+    },
+    {
+      "name": "add_contact",
+      "value": "Add contact"
+    },
+    {
+      "name": "add_profile_link",
+      "value": "Add link"
+    },
+    {
+      "name": "add_status",
+      "value": "Add status"
+    },
+    {
+      "name": "agree_continue",
+      "value": "Agree and continue"
+    },
+    {
+      "name": "all_read_done",
+      "value": "Local unread marks cleared"
+    },
+    {
+      "name": "broadcast_unavailable",
+      "value": "Broadcast lists are not available in this version."
+    },
+    {
+      "name": "bubble_title",
+      "value": "Chat bubbles"
+    },
+    {
+      "name": "call_add_favorite",
+      "value": "Add favorites"
+    },
+    {
+      "name": "call_favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "call_settings",
+      "value": "Call settings"
+    },
+    {
+      "name": "calls_hero_description",
+      "value": "Stay close to your friends. Making and receiving calls will be available in a future version."
+    },
+    {
+      "name": "calls_hero_title",
+      "value": "Bring your conversations closer"
+    },
+    {
+      "name": "calls_title",
+      "value": "Calls"
+    },
+    {
+      "name": "calls_unavailable",
+      "value": "Making, receiving and scheduling calls are not available in this version."
+    },
+    {
+      "name": "camera_action",
+      "value": "Camera"
+    },
+    {
+      "name": "camera_unavailable",
+      "value": "Taking and sending photos are not available in this version."
+    },
+    {
+      "name": "cancel_action",
+      "value": "Cancel"
+    },
+    {
+      "name": "channel_benefit_discover",
+      "value": "Find and explore channels"
+    },
+    {
+      "name": "channel_benefit_discover_description",
+      "value": "Channels are public, so anyone can find them and see what is shared."
+    },
+    {
+      "name": "channel_benefit_privacy",
+      "value": "More privacy for your phone number"
+    },
+    {
+      "name": "channel_benefit_privacy_description",
+      "value": "Your phone number is not revealed to followers or admins in a channel."
+    },
+    {
+      "name": "channel_benefit_updates",
+      "value": "Get updates about what you follow"
+    },
+    {
+      "name": "channel_benefit_updates_description",
+      "value": "Keep up with people and organizations you care about, all in one place."
+    },
+    {
+      "name": "channel_intro_title",
+      "value": "Follow your interests on WhatsApp Channels"
+    },
+    {
+      "name": "channel_legal_intro",
+      "value": "By continuing, you agree to the WhatsApp Channels Terms of Service and Privacy Policy."
+    },
+    {
+      "name": "channel_unavailable",
+      "value": "Following and creating channels are not available in this version. Use the official WhatsApp app."
+    },
+    {
+      "name": "channels_description",
+      "value": "Stay up to date on what matters to you. Channels you follow will appear here."
+    },
+    {
+      "name": "channels_empty",
+      "value": "Discover channels that interest you."
+    },
+    {
+      "name": "channels_section",
+      "value": "Channels"
+    },
+    {
+      "name": "chat_themes_title",
+      "value": "Chat theme"
+    },
+    {
+      "name": "communities_title",
+      "value": "Communities"
+    },
+    {
+      "name": "community_example",
+      "value": "Learn about communities ›"
+    },
+    {
+      "name": "community_hero_description",
+      "value": "Communities are not available yet. Synced group chats remain available in Chats."
+    },
+    {
+      "name": "community_hero_title",
+      "value": "Stay connected with a community"
+    },
+    {
+      "name": "community_unavailable",
+      "value": "Joining, creating and managing communities are not available in this version."
+    },
+    {
+      "name": "compose_status",
+      "value": "Create status"
+    },
+    {
+      "name": "contacts_empty",
+      "value": "No contacts to show yet. You can start a chat using a phone number."
+    },
+    {
+      "name": "contacts_load_failed",
+      "value": "Could not load contacts. Tap to retry."
+    },
+    {
+      "name": "contacts_source_caption",
+      "value": "People from existing chats. You can also start a chat using a phone number."
+    },
+    {
+      "name": "contacts_unavailable",
+      "value": "Address book sync and contact QR scanning are not available in this version."
+    },
+    {
+      "name": "create_call_link",
+      "value": "Create call link"
+    },
+    {
+      "name": "create_channel",
+      "value": "Create channel"
+    },
+    {
+      "name": "create_chat_list",
+      "value": "Create list"
+    },
+    {
+      "name": "create_community",
+      "value": "Start your community"
+    },
+    {
+      "name": "create_community_caption",
+      "value": "Bring related groups together"
+    },
+    {
+      "name": "devices_unavailable",
+      "value": "Managing linked devices is not available in this version."
+    },
+    {
+      "name": "dial_number",
+      "value": "Dial a number"
+    },
+    {
+      "name": "dismiss_channel",
+      "value": "Hide this channel"
+    },
+    {
+      "name": "explore_channels",
+      "value": "Explore more channels"
+    },
+    {
+      "name": "external_link_failed",
+      "value": "Could not open the link. Try again later."
+    },
+    {
+      "name": "favorite_chats",
+      "value": "Favorites"
+    },
+    {
+      "name": "favorites_unavailable",
+      "value": "Favorites, starred messages and custom lists are not available in this version."
+    },
+    {
+      "name": "find_channels",
+      "value": "Find channels to follow"
+    },
+    {
+      "name": "follow_channel",
+      "value": "Follow"
+    },
+    {
+      "name": "groups_unavailable",
+      "value": "Creating and managing groups are not available in this version."
+    },
+    {
+      "name": "invite_friends",
+      "value": "Invite friends"
+    },
+    {
+      "name": "linked_devices",
+      "value": "Linked devices"
+    },
+    {
+      "name": "linked_devices_caption",
+      "value": "Use WhatsApp on other devices"
+    },
+    {
+      "name": "load_more_contacts",
+      "value": "Load more contacts"
+    },
+    {
+      "name": "mark_all_read",
+      "value": "Mark all read locally"
+    },
+    {
+      "name": "more_actions",
+      "value": "More"
+    },
+    {
+      "name": "my_profile",
+      "value": "My profile"
+    },
+    {
+      "name": "new_broadcast",
+      "value": "New broadcast"
+    },
+    {
+      "name": "new_call",
+      "value": "New call"
+    },
+    {
+      "name": "new_community",
+      "value": "New community"
+    },
+    {
+      "name": "new_group",
+      "value": "New group"
+    },
+    {
+      "name": "no_matching_channels",
+      "value": "No matching channels"
+    },
+    {
+      "name": "notifications_unavailable",
+      "value": "System message notifications are not available in this version."
+    },
+    {
+      "name": "official_channel_description",
+      "value": "Official channel · Features and news"
+    },
+    {
+      "name": "official_channel_name",
+      "value": "WhatsApp"
+    },
+    {
+      "name": "open_my_profile",
+      "value": "View profile"
+    },
+    {
+      "name": "open_sidebar",
+      "value": "Open sidebar"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "private_chats_footer",
+      "value": "Personal messages are end-to-end encrypted in transit"
+    },
+    {
+      "name": "profile_about",
+      "value": "About"
+    },
+    {
+      "name": "profile_links",
+      "value": "Links"
+    },
+    {
+      "name": "profile_name",
+      "value": "Name"
+    },
+    {
+      "name": "profile_not_loaded",
+      "value": "Not available yet"
+    },
+    {
+      "name": "profile_phone",
+      "value": "Phone"
+    },
+    {
+      "name": "profile_photo",
+      "value": "Profile photo"
+    },
+    {
+      "name": "profile_title",
+      "value": "Profile"
+    },
+    {
+      "name": "profile_unavailable",
+      "value": "Reading and editing your profile photo and information are not available in this version."
+    },
+    {
+      "name": "profile_username",
+      "value": "Username"
+    },
+    {
+      "name": "publish_status",
+      "value": "Post"
+    },
+    {
+      "name": "recent_calls",
+      "value": "Recent calls"
+    },
+    {
+      "name": "recent_contacts",
+      "value": "WhatsApp contacts"
+    },
+    {
+      "name": "reset_theme",
+      "value": "Reset theme"
+    },
+    {
+      "name": "scan_contact",
+      "value": "Scan contact QR code"
+    },
+    {
+      "name": "schedule_call",
+      "value": "Schedule call"
+    },
+    {
+      "name": "search_action",
+      "value": "Search"
+    },
+    {
+      "name": "search_channels",
+      "value": "Search channels"
+    },
+    {
+      "name": "search_contacts",
+      "value": "Name or phone number"
+    },
+    {
+      "name": "select_call_contact",
+      "value": "Select call contact"
+    },
+    {
+      "name": "select_contacts",
+      "value": "Select contact"
+    },
+    {
+      "name": "set_about",
+      "value": "Set about"
+    },
+    {
+      "name": "settings_account",
+      "value": "Account"
+    },
+    {
+      "name": "settings_account_caption",
+      "value": "Security notifications, change number"
+    },
+    {
+      "name": "settings_chats_caption",
+      "value": "Themes, wallpapers, chat history"
+    },
+    {
+      "name": "settings_lists",
+      "value": "Lists"
+    },
+    {
+      "name": "settings_lists_caption",
+      "value": "Manage people and groups"
+    },
+    {
+      "name": "settings_notifications",
+      "value": "Notifications"
+    },
+    {
+      "name": "settings_privacy",
+      "value": "Privacy"
+    },
+    {
+      "name": "settings_privacy_caption",
+      "value": "Blocked contacts, disappearing messages"
+    },
+    {
+      "name": "settings_title",
+      "value": "Settings"
+    },
+    {
+      "name": "settings_unavailable",
+      "value": "This setting is not available yet."
+    },
+    {
+      "name": "starred_messages",
+      "value": "Starred"
+    },
+    {
+      "name": "status_lifetime",
+      "value": "Disappears after 24 hours"
+    },
+    {
+      "name": "status_media_unavailable",
+      "value": "Photo, video and voice status are not available in this version."
+    },
+    {
+      "name": "status_photo",
+      "value": "Photo or video"
+    },
+    {
+      "name": "status_placeholder",
+      "value": "Share what is on your mind…"
+    },
+    {
+      "name": "status_privacy",
+      "value": "Status privacy"
+    },
+    {
+      "name": "status_privacy_unavailable",
+      "value": "Reading and changing status privacy are not available in this version."
+    },
+    {
+      "name": "status_publish_unavailable",
+      "value": "Posting status is not available in this version. Your draft has been kept."
+    },
+    {
+      "name": "status_section",
+      "value": "Status"
+    },
+    {
+      "name": "terms_of_service",
+      "value": "Terms of Service"
+    },
+    {
+      "name": "theme_blue",
+      "value": "Blue"
+    },
+    {
+      "name": "theme_changes_caption",
+      "value": "Change chat bubbles and the app background. Only you see your theme."
+    },
+    {
+      "name": "theme_classic",
+      "value": "Default"
+    },
+    {
+      "name": "theme_customize",
+      "value": "Customize"
+    },
+    {
+      "name": "theme_graphite",
+      "value": "Graphite"
+    },
+    {
+      "name": "theme_lilac",
+      "value": "Lilac"
+    },
+    {
+      "name": "theme_mint",
+      "value": "Mint"
+    },
+    {
+      "name": "theme_ocean",
+      "value": "Ocean"
+    },
+    {
+      "name": "theme_peach",
+      "value": "Peach"
+    },
+    {
+      "name": "theme_presets",
+      "value": "Themes"
+    },
+    {
+      "name": "theme_rose",
+      "value": "Rose"
+    },
+    {
+      "name": "theme_save_failed",
+      "value": "Could not save the theme. Select it again to retry."
+    },
+    {
+      "name": "theme_selected",
+      "value": "Selected"
+    },
+    {
+      "name": "toggle_channels",
+      "value": "Expand or collapse channels"
+    },
+    {
+      "name": "updates_title",
+      "value": "Updates"
+    },
+    {
+      "name": "wallpaper_title",
+      "value": "Wallpaper"
+    },
+    {
+      "name": "theme_not_selected",
+      "value": "Not selected"
+    },
+    {
+      "name": "material_settings_title",
+      "value": "Display and materials"
+    },
+    {
+      "name": "material_settings_caption",
+      "value": "Title bar, tab bar, controls and overlays"
+    },
+    {
+      "name": "material_settings_description",
+      "value": "Adjust immersive materials across the app. Thickness and tint apply immediately and are saved for the next launch."
+    },
+    {
+      "name": "material_title",
+      "value": "Immersive title bar"
+    },
+    {
+      "name": "material_tabs",
+      "value": "Tab bar material"
+    },
+    {
+      "name": "material_gradient",
+      "value": "Bottom gradient mask"
+    },
+    {
+      "name": "material_controls",
+      "value": "Search and capsule thickness"
+    },
+    {
+      "name": "material_overlays",
+      "value": "Menu and sheet materials"
+    },
+    {
+      "name": "material_overlay_thickness",
+      "value": "Menu and sheet thickness"
+    },
+    {
+      "name": "material_fab_tint",
+      "value": "Tint floating button with accent"
+    },
+    {
+      "name": "material_save_failed",
+      "value": "Could not save material settings. Try again."
+    },
+    {
+      "name": "material_ultra_thin",
+      "value": "Ultra thin"
+    },
+    {
+      "name": "material_thin",
+      "value": "Thin"
+    },
+    {
+      "name": "material_regular",
+      "value": "Regular"
+    },
+    {
+      "name": "material_thick",
+      "value": "Thick"
+    },
+    {
+      "name": "material_ultra_thick",
+      "value": "Ultra thick"
+    },
+    {
+      "name": "material_exquisite",
+      "value": "Exquisite"
+    },
+    {
+      "name": "material_gentle",
+      "value": "Gentle"
+    },
+    {
+      "name": "material_smooth",
+      "value": "Smooth"
+    },
+    {
+      "name": "material_adaptive",
+      "value": "Adaptive"
+    },
+    {
+      "name": "ui_preview_label",
+      "value": "UI preview"
+    },
+    {
+      "name": "ui_preview_caption",
+      "value": "Local UI preview. No account connection or chat data is loaded."
+    },
+    {
+      "name": "ui_preview_light",
+      "value": "Preview light appearance"
+    },
+    {
+      "name": "ui_preview_dark",
+      "value": "Preview dark appearance"
+    },
+    {
+      "name": "ui_preview_system",
+      "value": "Preview system appearance"
+    },
+    {
+      "name": "ui_preview_appearance_failed",
+      "value": "Could not change preview appearance. Please try again."
+    },
+    {
+      "name": "accent_green",
+      "value": "Classic green"
+    },
+    {
+      "name": "app_accent_title",
+      "value": "Accent colour"
+    },
+    {
+      "name": "app_accent_global_caption",
+      "value": "Applies throughout the app to titles, tabs, buttons, switches and material lighting."
+    },
+    {
+      "name": "settings_chats",
+      "value": "Chats"
+    },
+    {
+      "name": "settings_notifications_caption",
+      "value": "Messages, groups and sounds"
+    },
+    {
+      "name": "settings_storage",
+      "value": "Storage and data"
+    },
+    {
+      "name": "settings_storage_caption",
+      "value": "Network usage, auto-download"
+    },
+    {
+      "name": "settings_parental",
+      "value": "Parental controls"
+    },
+    {
+      "name": "settings_parental_caption",
+      "value": "Settings for family members"
+    },
+    {
+      "name": "settings_accessibility",
+      "value": "Accessibility"
+    },
+    {
+      "name": "settings_accessibility_caption",
+      "value": "Increased contrast, animations"
+    },
+    {
+      "name": "settings_language",
+      "value": "App language"
+    },
+    {
+      "name": "settings_language_caption",
+      "value": "Device language"
+    },
+    {
+      "name": "settings_help",
+      "value": "Help and feedback"
+    },
+    {
+      "name": "settings_help_caption",
+      "value": "Help centre, contact us, privacy policy"
+    },
+    {
+      "name": "settings_account_center",
+      "value": "Accounts Centre"
+    },
+    {
+      "name": "settings_account_center_caption",
+      "value": "Manage your experiences across WhatsApp, Facebook, Instagram and more."
+    },
+    {
+      "name": "search_settings",
+      "value": "Search settings"
+    },
+    {
+      "name": "profile_qr",
+      "value": "My QR code"
+    },
+    {
+      "name": "profile_qr_unavailable",
+      "value": "Personal QR codes are not available in this version."
+    },
+    {
+      "name": "edit_profile",
+      "value": "Edit profile"
+    },
+    {
+      "name": "account_switch_unavailable",
+      "value": "Adding or switching accounts is not available in this version."
+    },
+    {
+      "name": "chat_theme_global_caption",
+      "value": "Applies to all chats"
+    },
+    {
+      "name": "chat_theme_chat_caption",
+      "value": "Applies only to this chat"
+    },
+    {
+      "name": "wallpaper_apply_globally",
+      "value": "Apply throughout the app"
+    },
+    {
+      "name": "chat_history_title",
+      "value": "Chat history"
+    },
+    {
+      "name": "wallpaper_sources",
+      "value": "Wallpaper source"
+    },
+    {
+      "name": "wallpaper_doodle",
+      "value": "Geometric pattern"
+    },
+    {
+      "name": "wallpaper_solid",
+      "value": "Solid color"
+    },
+    {
+      "name": "wallpaper_photo",
+      "value": "Choose from Photos"
+    },
+    {
+      "name": "wallpaper_local_caption",
+      "value": "Wallpapers are shown only on this device. The online wallpaper catalog is not available yet."
+    },
+    {
+      "name": "feature_not_connected",
+      "value": "This feature is not available yet"
+    },
+    {
+      "name": "chat_sync_issue",
+      "value": "Message sync encountered an issue. Check your connection or reconnect."
+    },
+    {
+      "name": "wallpaper_photo_palette_caption",
+      "value": "Your selected photo stays in place when you change the color palette."
+    },
+    {
+      "name": "wallpaper_photo_missing",
+      "value": "Your saved wallpaper could not be read. Built-in doodles are shown until you choose another wallpaper."
+    },
+    {
+      "name": "theme_settings_recovered",
+      "value": "Your saved appearance could not be read. Defaults are shown until you save a new selection."
+    },
+    {
+      "name": "settings_chat_input",
+      "value": "Message input"
+    },
+    {
+      "name": "settings_selected",
+      "value": "Selected"
+    },
+    {
+      "name": "settings_follow_system",
+      "value": "Follow system"
+    },
+    {
+      "name": "settings_language_chinese",
+      "value": "Simplified Chinese"
+    },
+    {
+      "name": "settings_language_english",
+      "value": "English"
+    },
+    {
+      "name": "settings_font_title",
+      "value": "App text size"
+    },
+    {
+      "name": "settings_font_standard",
+      "value": "Standard"
+    },
+    {
+      "name": "settings_font_large",
+      "value": "Larger"
+    },
+    {
+      "name": "settings_font_largest",
+      "value": "Largest"
+    },
+    {
+      "name": "settings_font_sample",
+      "value": "Text size applies throughout the app. System text-size changes are followed when selected."
+    },
+    {
+      "name": "settings_reduce_motion",
+      "value": "Reduce tab motion"
+    },
+    {
+      "name": "settings_reduce_motion_caption",
+      "value": "Switch bottom tabs immediately without the slide animation."
+    },
+    {
+      "name": "settings_enter_sends",
+      "value": "Enter sends a message"
+    },
+    {
+      "name": "settings_enter_sends_caption",
+      "value": "When enabled, the chat keyboard Enter key sends text. Otherwise it inserts a new line."
+    },
+    {
+      "name": "settings_local_scope",
+      "value": "These settings are saved on this device and restored after restart."
+    },
+    {
+      "name": "settings_saved",
+      "value": "Saved and applied"
+    },
+    {
+      "name": "settings_save_failed",
+      "value": "Could not save. The previous setting was restored. Try again."
+    },
+    {
+      "name": "settings_recovery_required",
+      "value": "Settings could not be fully restored. Reopen the app and check them."
+    },
+    {
+      "name": "settings_save_unconfirmed",
+      "value": "The request was sent, but could not be confirmed by reading it back. Refresh to verify before submitting again."
+    },
+    {
+      "name": "settings_account_required",
+      "value": "Link an account to read or change this WhatsApp setting."
+    },
+    {
+      "name": "settings_account_offline",
+      "value": "The account is offline. Reconnect, then refresh this page."
+    },
+    {
+      "name": "settings_request_failed",
+      "value": "The request failed. It has not been marked saved. Check the connection and try again."
+    },
+    {
+      "name": "settings_on",
+      "value": "On"
+    },
+    {
+      "name": "settings_off",
+      "value": "Off"
+    },
+    {
+      "name": "settings_not_loaded",
+      "value": "Not loaded"
+    },
+    {
+      "name": "settings_server_scope",
+      "value": "These values come directly from your WhatsApp account. Changes are read back after saving."
+    },
+    {
+      "name": "settings_server_saved",
+      "value": "Saved by the server and confirmed by reading it back."
+    },
+    {
+      "name": "settings_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "privacy_last_seen",
+      "value": "Last seen"
+    },
+    {
+      "name": "privacy_online",
+      "value": "Online status"
+    },
+    {
+      "name": "privacy_groups",
+      "value": "Who can add me to groups"
+    },
+    {
+      "name": "privacy_read_receipts",
+      "value": "Read receipts"
+    },
+    {
+      "name": "privacy_calls",
+      "value": "Who can call me"
+    },
+    {
+      "name": "privacy_messages",
+      "value": "Who can message me"
+    },
+    {
+      "name": "privacy_defense",
+      "value": "Account defense mode"
+    },
+    {
+      "name": "privacy_everyone",
+      "value": "Everyone"
+    },
+    {
+      "name": "privacy_contacts",
+      "value": "My contacts"
+    },
+    {
+      "name": "privacy_nobody",
+      "value": "Nobody"
+    },
+    {
+      "name": "privacy_match_last",
+      "value": "Same as last seen"
+    },
+    {
+      "name": "privacy_known",
+      "value": "Known users"
+    },
+    {
+      "name": "privacy_contacts_except",
+      "value": "My contacts except…"
+    },
+    {
+      "name": "privacy_blocked",
+      "value": "Blocked contacts"
+    },
+    {
+      "name": "settings_devices_scope",
+      "value": "Device identifiers read from the account server. Names and online times are not inferred, and devices are not automatically removed."
+    },
+    {
+      "name": "settings_blocked_scope",
+      "value": "Blocking or unblocking changes your WhatsApp account and is verified by reading the result back."
+    },
+    {
+      "name": "settings_device_identifier",
+      "value": "Device identifier"
+    },
+    {
+      "name": "settings_devices_empty",
+      "value": "The server returned no devices."
+    },
+    {
+      "name": "settings_block_contact",
+      "value": "Block this number"
+    },
+    {
+      "name": "settings_unblock_contact",
+      "value": "Unblock"
+    },
+    {
+      "name": "settings_blocked_empty",
+      "value": "No blocked contacts."
+    },
+    {
+      "name": "settings_profile_name_synced",
+      "value": "Name saved and account synchronization completed."
+    },
+    {
+      "name": "settings_profile_name_pending",
+      "value": "Name sent. Synchronization to other devices is still pending; retry synchronization separately."
+    },
+    {
+      "name": "settings_profile_retry_sync",
+      "value": "Retry name sync"
+    },
+    {
+      "name": "settings_save_name",
+      "value": "Save name"
+    },
+    {
+      "name": "settings_save_about",
+      "value": "Save about"
+    },
+    {
+      "name": "settings_contact_qr_caption",
+      "value": "This QR contains your WhatsApp phone contact link. It opens a chat and does not link an account."
+    },
+    {
+      "name": "settings_username_absent",
+      "value": "No username was returned for this account"
+    },
+    {
+      "name": "settings_profile_primary_caption",
+      "value": "The phone number and username are read from the account. Manage changes on your primary WhatsApp phone."
+    },
+    {
+      "name": "settings_not_selected",
+      "value": "Not selected"
+    },
+    {
+      "name": "notifications_system_on",
+      "value": "System notifications allowed"
+    },
+    {
+      "name": "notifications_system_off",
+      "value": "System notifications not allowed"
+    },
+    {
+      "name": "notifications_permission",
+      "value": "Allow notifications"
+    },
+    {
+      "name": "notifications_system_settings",
+      "value": "System notification settings"
+    },
+    {
+      "name": "notifications_enable",
+      "value": "New message alerts"
+    },
+    {
+      "name": "notifications_direct",
+      "value": "Direct chat notifications"
+    },
+    {
+      "name": "notifications_groups",
+      "value": "Group notifications"
+    },
+    {
+      "name": "notifications_preview",
+      "value": "Show sender and message preview"
+    },
+    {
+      "name": "notifications_test",
+      "value": "Send test notification"
+    },
+    {
+      "name": "notifications_test_sent",
+      "value": "Test notification submitted to the system"
+    },
+    {
+      "name": "notification_test_body",
+      "value": "This is a local Wharmony test notification."
+    },
+    {
+      "name": "notification_new_message",
+      "value": "You have a new message"
+    },
+    {
+      "name": "notifications_process_scope",
+      "value": "Alerts cover new messages received on this device. Real-time alerts are not guaranteed after the system terminates the app. Adjust sound, banners and vibration in system notification settings."
+    },
+    {
+      "name": "notifications_action_failed",
+      "value": "Notification action could not be completed. Check system permission and try again."
+    },
+    {
+      "name": "chat_lists_local_scope",
+      "value": "Lists and favorites are stored on this device and filter existing chats. They do not sync to other devices. Up to 49 custom lists and 1000 chats per list."
+    },
+    {
+      "name": "chat_list_name",
+      "value": "List name"
+    },
+    {
+      "name": "chat_list_selected_count",
+      "value": "%d chats"
+    },
+    {
+      "name": "chat_lists_load_more",
+      "value": "Load more chats"
+    },
+    {
+      "name": "chat_lists_no_chats",
+      "value": "There are no chats to select on this device yet."
+    },
+    {
+      "name": "chat_list_save",
+      "value": "Save list"
+    },
+    {
+      "name": "chat_list_delete",
+      "value": "Delete list"
+    },
+    {
+      "name": "chat_list_delete_confirm",
+      "value": "Only this list will be deleted. Chats and messages will be kept."
+    },
+    {
+      "name": "chat_list_show",
+      "value": "Show chats in list"
+    },
+    {
+      "name": "chat_history_export_scope",
+      "value": "Choose a chat to export messages saved on this device as JSON. Includes text and markers for other message types, without unsent drafts, media attachments or account credentials. Each export supports up to 20000 messages and 8 MiB of source text. You choose where to save it."
+    },
+    {
+      "name": "chat_history_statistics",
+      "value": "Chats %d · Messages %d · Text %d bytes · Pending sends %d"
+    },
+    {
+      "name": "chat_history_export",
+      "value": "Choose location and export chat"
+    },
+    {
+      "name": "chat_history_exported",
+      "value": "Chat saved to the selected file"
+    },
+    {
+      "name": "chat_history_cancelled",
+      "value": "Export cancelled"
+    },
+    {
+      "name": "chat_history_export_failed",
+      "value": "Export did not complete. An incomplete file may remain at the selected location. Check it before trying again."
+    },
+    {
+      "name": "chat_history_too_large",
+      "value": "This chat exceeds the export limit of 20000 messages or 8 MiB of source text."
+    },
+    {
+      "name": "profile_photo_absent",
+      "value": "No profile photo"
+    },
+    {
+      "name": "profile_photo_choose",
+      "value": "Choose profile photo"
+    },
+    {
+      "name": "profile_photo_upload",
+      "value": "Confirm photo upload"
+    },
+    {
+      "name": "profile_photo_remove",
+      "value": "Remove profile photo"
+    },
+    {
+      "name": "profile_photo_remove_confirm",
+      "value": "Remove the current photo from your account?"
+    },
+    {
+      "name": "profile_photo_crop_caption",
+      "value": "The photo is center-cropped to 640×640 as previewed. It is uploaded only after confirmation."
+    },
+    {
+      "name": "profile_photo_select_failed",
+      "value": "The selected image could not be read or processed. Choose another image."
+    },
+    {
+      "name": "account_client_scope",
+      "value": "Add, switch and sign out of local accounts in Account management. Manage number changes, two-step verification and WhatsApp account deletion on your primary phone."
+    },
+    {
+      "name": "local_accounts_title",
+      "value": "Account management"
+    },
+    {
+      "name": "local_accounts_scope",
+      "value": "Each account stores its own session and chats. Switching keeps the previous account. Only the active account stays connected."
+    },
+    {
+      "name": "local_accounts_add",
+      "value": "Add account"
+    },
+    {
+      "name": "local_accounts_logout",
+      "value": "Sign out of current account"
+    },
+    {
+      "name": "local_accounts_logout_confirm",
+      "value": "Signing out removes this account's session credentials and chats from this device. Other accounts are kept. You will need to link it again to use it. Sign out?"
+    },
+    {
+      "name": "local_accounts_current",
+      "value": "Current account"
+    },
+    {
+      "name": "local_accounts_saved",
+      "value": "Linked session saved"
+    },
+    {
+      "name": "local_accounts_unlinked",
+      "value": "Unlinked account"
+    },
+    {
+      "name": "local_accounts_needs_link",
+      "value": "Needs linking or reconnection"
+    },
+    {
+      "name": "local_accounts_load_failed",
+      "value": "Could not read local accounts. Try again."
+    },
+    {
+      "name": "local_accounts_changing",
+      "value": "Updating account…"
+    },
+    {
+      "name": "local_accounts_change_failed",
+      "value": "The account operation could not finish. Restoring the current account. Try again later."
+    },
+    {
+      "name": "local_accounts_remote_unconfirmed",
+      "value": "Signed out locally, but WhatsApp has not confirmed unlinking. Check Linked devices on your primary phone and remove this device."
+    },
+    {
+      "name": "local_accounts_cleanup_failed",
+      "value": "This account is disabled, but some local data could not be removed. Retry cleanup. Check Linked devices on your primary phone to confirm remote unlinking."
+    },
+    {
+      "name": "local_accounts_ok",
+      "value": "OK"
+    },
+    {
+      "name": "parental_client_scope",
+      "value": "Parental management is not implemented in this client. It does not change account or privacy controls on behalf of a guardian. Check available parental controls in the official WhatsApp app and use its Help Center for eligibility and setup."
+    },
+    {
+      "name": "meta_client_scope",
+      "value": "Meta Accounts Center is not integrated in this client. It cannot link, remove or switch Meta accounts. Manage them in the official WhatsApp app. Official help and the privacy policy are available below."
+    },
+    {
+      "name": "help_official_center",
+      "value": "WhatsApp Help Center"
+    },
+    {
+      "name": "help_privacy_policy",
+      "value": "WhatsApp privacy policy"
+    },
+    {
+      "name": "invite_share_download",
+      "value": "Share WhatsApp download link"
+    },
+    {
+      "name": "invite_share_contact",
+      "value": "Share my contact link"
+    },
+    {
+      "name": "invite_share_scope",
+      "value": "The system share panel lets you choose the recipient and action. The contact link uses your actual account number."
+    },
+    {
+      "name": "settings_external_failed",
+      "value": "Could not open system sharing or the external app. Try again later."
+    },
+    {
+      "name": "storage_settings_scope",
+      "value": "Local app data and temporary cache, measured by regular-file logical sizes. These figures do not measure cloud storage or chat capacity."
+    },
+    {
+      "name": "storage_settings_files",
+      "value": "App data"
+    },
+    {
+      "name": "storage_settings_cache",
+      "value": "Temporary cache"
+    },
+    {
+      "name": "storage_settings_files_caption",
+      "value": "Includes local databases and saved chat backgrounds. App data is measured here and is not deleted."
+    },
+    {
+      "name": "storage_settings_counts",
+      "value": "%d files · %d folders"
+    },
+    {
+      "name": "storage_settings_partial",
+      "value": "Only the measured portion is shown. Scan limits, access failures or skipped special files may leave these figures incomplete."
+    },
+    {
+      "name": "storage_settings_unavailable",
+      "value": "Measurement unavailable"
+    },
+    {
+      "name": "storage_settings_reading",
+      "value": "Measuring local usage…"
+    },
+    {
+      "name": "storage_settings_busy",
+      "value": "A local storage operation is in progress. Refresh shortly."
+    },
+    {
+      "name": "storage_settings_clear",
+      "value": "Clear temporary cache"
+    },
+    {
+      "name": "storage_settings_confirm_title",
+      "value": "Clear temporary cache?"
+    },
+    {
+      "name": "storage_settings_confirm_caption",
+      "value": "Only regular temporary-cache files will be deleted. Account data, message databases and chat backgrounds are kept. Some cache may be generated again later."
+    },
+    {
+      "name": "storage_settings_confirm",
+      "value": "Confirm clear"
+    },
+    {
+      "name": "storage_settings_clearing",
+      "value": "Clearing and measuring again…"
+    },
+    {
+      "name": "storage_settings_cleared",
+      "value": "Deleted %d cache files. The displayed usage has been measured again."
+    },
+    {
+      "name": "storage_settings_clear_partial",
+      "value": "Deleted %d cache files. Some files were kept or remain unprocessed. Usage below has been measured again."
+    },
+    {
+      "name": "storage_settings_clear_failed",
+      "value": "Cache clearing could not be completed. Check the current usage and try again later."
+    },
+    {
+      "name": "storage_settings_wallpaper",
+      "value": "Manage chat backgrounds"
+    },
+    {
+      "name": "storage_settings_wallpaper_caption",
+      "value": "Change or remove a saved background in chat themes."
+    },
+    {
+      "name": "storage_settings_size_bytes",
+      "value": "%s B"
+    },
+    {
+      "name": "storage_settings_size_kib",
+      "value": "%s KiB"
+    },
+    {
+      "name": "storage_settings_size_mib",
+      "value": "%s MiB"
+    },
+    {
+      "name": "storage_settings_size_gib",
+      "value": "%s GiB"
+    },
+    {
+      "name": "call_settings_account_scope",
+      "value": "Manage who can call your WhatsApp account and its blocked contacts. A linked account must be online."
+    },
+    {
+      "name": "call_settings_privacy_caption",
+      "value": "Choose who can call your WhatsApp account."
+    },
+    {
+      "name": "call_settings_blocked_caption",
+      "value": "View, add or remove blocked contacts for your account."
+    },
+    {
+      "name": "settings_operation_pending",
+      "value": "The operation is still finishing. Refresh and check it before making another change."
+    },
+    {
+      "name": "status_audience_changed",
+      "value": "The audience changed on another device. Refresh before choosing again."
+    },
+    {
+      "name": "status_audience_limit",
+      "value": "Select up to 1000 accounts."
+    },
+    {
+      "name": "status_audience_only",
+      "value": "Only share with selected accounts"
+    },
+    {
+      "name": "status_audience_except",
+      "value": "My contacts except selected accounts"
+    },
+    {
+      "name": "status_audience_close_friends",
+      "value": "Close friends audience"
+    },
+    {
+      "name": "status_audience_custom",
+      "value": "Custom audience lists"
+    },
+    {
+      "name": "status_audience_unknown",
+      "value": "Unsupported audience format"
+    },
+    {
+      "name": "status_audience_scope",
+      "value": "This shows the status audience last synced from your account, separately from About visibility. The audience is refreshed before saving and synced again afterward. Publishing status updates is not implemented in this client."
+    },
+    {
+      "name": "status_audience_not_observed",
+      "value": "No audience has been synced from your phone yet. All contacts will not be selected by default. Refresh to try again."
+    },
+    {
+      "name": "status_audience_advanced_scope",
+      "value": "This audience uses close friends, custom lists or multiple modes. This client keeps it read-only and preserves the complete settings. Edit it in WhatsApp on your primary phone."
+    },
+    {
+      "name": "status_audience_list_summary",
+      "value": "%s · %d accounts"
+    },
+    {
+      "name": "status_audience_members_scope",
+      "value": "Choose from direct chats on this device; this is not a complete address book. Other existing audience members are kept and can be removed. Selecting nobody in Only share with means nobody is included."
+    },
+    {
+      "name": "status_audience_remove",
+      "value": "Remove from selected accounts"
+    },
+    {
+      "name": "status_audience_save",
+      "value": "Save status audience"
+    },
+    {
+      "name": "onboarding_welcome_title",
+      "value": "Welcome to Wharmony"
+    },
+    {
+      "name": "onboarding_welcome_body",
+      "value": "Make yourself at home. Set up a few essentials, then choose the interface you prefer."
+    },
+    {
+      "name": "onboarding_start",
+      "value": "Get started"
+    },
+    {
+      "name": "onboarding_back",
+      "value": "Back"
+    },
+    {
+      "name": "onboarding_step",
+      "value": "Step %d of 5"
+    },
+    {
+      "name": "onboarding_notifications_title",
+      "value": "Stay in the conversation"
+    },
+    {
+      "name": "onboarding_notifications_body",
+      "value": "Allow Wharmony to send system notifications. You can also enable them later in settings."
+    },
+    {
+      "name": "onboarding_notifications_allow",
+      "value": "Allow notifications"
+    },
+    {
+      "name": "onboarding_notifications_allowed",
+      "value": "System notifications are enabled."
+    },
+    {
+      "name": "onboarding_notifications_denied",
+      "value": "System notifications are not enabled. You can continue and set them up later."
+    },
+    {
+      "name": "onboarding_notifications_failed",
+      "value": "Notification permission could not be confirmed. Try again or set it up later."
+    },
+    {
+      "name": "onboarding_notifications_checking",
+      "value": "Checking notification permission…"
+    },
+    {
+      "name": "onboarding_notifications_requesting",
+      "value": "Choose an option in the system prompt…"
+    },
+    {
+      "name": "onboarding_notifications_later",
+      "value": "Set up later"
+    },
+    {
+      "name": "onboarding_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "onboarding_account_title",
+      "value": "Link your account"
+    },
+    {
+      "name": "onboarding_account_body",
+      "value": "Use Linked devices in WhatsApp on your phone to link Wharmony to your account."
+    },
+    {
+      "name": "onboarding_account_link",
+      "value": "Link account"
+    },
+    {
+      "name": "onboarding_account_later",
+      "value": "Link later"
+    },
+    {
+      "name": "onboarding_account_linked",
+      "value": "Your account is linked. You can continue."
+    },
+    {
+      "name": "onboarding_account_later_caption",
+      "value": "You can choose an interface first and link your account later."
+    },
+    {
+      "name": "onboarding_profile_title",
+      "value": "Make yourself known"
+    },
+    {
+      "name": "onboarding_profile_body",
+      "value": "Keep your account’s existing profile or open your profile to make changes. You can also do this later."
+    },
+    {
+      "name": "onboarding_profile_edit",
+      "value": "Edit profile"
+    },
+    {
+      "name": "onboarding_profile_use_existing",
+      "value": "Use existing profile"
+    },
+    {
+      "name": "onboarding_profile_later",
+      "value": "Set up later"
+    },
+    {
+      "name": "onboarding_style_title",
+      "value": "Choose what feels familiar"
+    },
+    {
+      "name": "onboarding_style_body",
+      "value": "Choose the navigation and layout you prefer. You can change this later in settings."
+    },
+    {
+      "name": "onboarding_style_android",
+      "value": "Android layout"
+    },
+    {
+      "name": "onboarding_style_ios",
+      "value": "iOS layout"
+    },
+    {
+      "name": "onboarding_style_android_caption",
+      "value": "Four main tabs"
+    },
+    {
+      "name": "onboarding_style_ios_caption",
+      "value": "Five bottom tabs"
+    },
+    {
+      "name": "onboarding_style_shared",
+      "value": "Both interfaces share the same account and chat data."
+    },
+    {
+      "name": "onboarding_style_select",
+      "value": "Select a layout to continue"
+    },
+    {
+      "name": "onboarding_style_selected",
+      "value": "Selected"
+    },
+    {
+      "name": "onboarding_style_not_selected",
+      "value": "Not selected"
+    },
+    {
+      "name": "onboarding_finish",
+      "value": "Open Wharmony"
+    },
+    {
+      "name": "onboarding_save_failed",
+      "value": "Your choice could not be saved. Your current step has been kept. Please try again."
+    },
+    {
+      "name": "onboarding_recovery_required",
+      "value": "Setup preferences cannot be saved safely right now. Reopen the app and try again."
+    },
+    {
+      "name": "onboarding_preview_caption",
+      "value": "This is an interface preview. System permissions and account actions are not requested."
+    },
+    {
+      "name": "ios_self_title",
+      "value": "You"
+    },
+    {
+      "name": "ios_feature_not_implemented",
+      "value": "Not available yet"
+    },
+    {
+      "name": "interface_habit_title",
+      "value": "Interface layout"
+    },
+    {
+      "name": "interface_habit_caption",
+      "value": "Choose the Android or iOS layout. Your account, chats and appearance settings are kept."
+    },
+    {
+      "name": "interface_habit_apply",
+      "value": "Apply layout"
+    },
+    {
+      "name": "ios_attachment_unavailable",
+      "value": "Attachment sending is not available yet"
+    },
+    {
+      "name": "link_screen_title",
+      "value": "Link this device"
+    },
+    {
+      "name": "link_screen_body",
+      "value": "Link from WhatsApp on your phone to use the same account in Wharmony."
+    },
+    {
+      "name": "link_header_title",
+      "value": "Link a device"
+    },
+    {
+      "name": "link_scan_title",
+      "value": "Scan the QR code"
+    },
+    {
+      "name": "link_scan_body",
+      "value": "Scan below from Linked devices in WhatsApp on your phone. Setup continues when linking completes."
+    },
+    {
+      "name": "link_phone_title",
+      "value": "Enter your phone number"
+    },
+    {
+      "name": "link_phone_body",
+      "value": "Use your WhatsApp phone number to link this device to your account."
+    },
+    {
+      "name": "link_code_title",
+      "value": "Enter the code on your phone"
+    },
+    {
+      "name": "link_phone_label",
+      "value": "Country code and phone number"
+    },
+    {
+      "name": "link_phone_no_sms",
+      "value": "Include the country code, for example 86 for mainland China, using digits only. The linking code appears here; no SMS is sent."
+    },
+    {
+      "name": "link_step_open",
+      "value": "Open WhatsApp on your phone."
+    },
+    {
+      "name": "link_step_devices",
+      "value": "Go to Linked devices in Settings or the menu."
+    },
+    {
+      "name": "link_step_scan",
+      "value": "Tap Link a device, then scan the QR code generated here."
+    },
+    {
+      "name": "link_step_phone",
+      "value": "Tap Link a device, choose to link with a phone number, then enter the code shown here."
+    },
+    {
+      "name": "link_get_qr",
+      "value": "Get a linking QR code"
+    },
+    {
+      "name": "link_preparing",
+      "value": "Getting ready…"
+    },
+    {
+      "name": "link_waiting",
+      "value": "Waiting to link…"
+    },
+    {
+      "name": "link_return",
+      "value": "Back"
+    },
+    {
+      "name": "link_footer_privacy",
+      "value": "Manage this device later in Linked devices on your phone."
+    },
+    {
+      "name": "onboarding_swipe_hint",
+      "value": "Swipe left to continue, right to go back, or use the buttons below"
+    },
+    {
+      "name": "onboarding_swipe_notifications",
+      "value": "Swipe left to set up notifications later, right to go back"
+    },
+    {
+      "name": "onboarding_swipe_account",
+      "value": "Swipe left to link your account later, right to go back"
+    },
+    {
+      "name": "onboarding_swipe_style",
+      "value": "Choose a layout, then tap Finish. Swipe right to go back"
+    },
+    {
+      "name": "chat_title_info_hint",
+      "value": "Conversation info"
+    },
+    {
+      "name": "chat_menu_contact_info",
+      "value": "Contact info"
+    },
+    {
+      "name": "chat_menu_search",
+      "value": "Search"
+    },
+    {
+      "name": "chat_menu_media_links_docs",
+      "value": "Media, links and docs"
+    },
+    {
+      "name": "chat_menu_disappearing",
+      "value": "Disappearing messages"
+    },
+    {
+      "name": "material_profile_status",
+      "value": "Profile status button"
+    },
+    {
+      "name": "material_profile_status_thickness",
+      "value": "Status button thickness"
+    },
+    {
+      "name": "work_status_available",
+      "value": "Available"
+    },
+    {
+      "name": "work_status_busy",
+      "value": "Busy"
+    },
+    {
+      "name": "work_status_meeting",
+      "value": "In a meeting"
+    },
+    {
+      "name": "work_status_focus",
+      "value": "Focusing"
+    },
+    {
+      "name": "work_status_rest",
+      "value": "Taking a break"
+    },
+    {
+      "name": "work_status_custom",
+      "value": "Custom status…"
+    },
+    {
+      "name": "work_status_clear",
+      "value": "Clear status"
+    },
+    {
+      "name": "work_status_saved",
+      "value": "Work status updated"
+    },
+    {
+      "name": "work_status_failed",
+      "value": "Could not update work status"
+    },
+    {
+      "name": "builtin_wallpapers_title",
+      "value": "Built-in backgrounds"
+    },
+    {
+      "name": "official_wallpapers_caption",
+      "value": "Photos, gradients and default doodles"
+    },
+    {
+      "name": "settings_section_appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "settings_section_chat",
+      "value": "Chats"
+    },
+    {
+      "name": "settings_section_account",
+      "value": "Your account"
+    },
+    {
+      "name": "settings_section_privacy_visibility",
+      "value": "Who can see my personal info"
+    },
+    {
+      "name": "settings_section_privacy_interaction",
+      "value": "Messages and calls"
+    },
+    {
+      "name": "settings_section_system",
+      "value": "System settings"
+    },
+    {
+      "name": "settings_section_message_notifications",
+      "value": "Message notifications"
+    },
+    {
+      "name": "settings_section_group_notifications",
+      "value": "Group notifications"
+    },
+    {
+      "name": "settings_section_preview",
+      "value": "Notification previews"
+    },
+    {
+      "name": "settings_section_local_storage",
+      "value": "Device storage"
+    },
+    {
+      "name": "settings_section_storage_tools",
+      "value": "Storage tools"
+    },
+    {
+      "name": "settings_section_your_lists",
+      "value": "Your lists"
+    },
+    {
+      "name": "settings_section_list_members",
+      "value": "List members"
+    },
+    {
+      "name": "settings_section_profile_details",
+      "value": "Personal details"
+    },
+    {
+      "name": "settings_section_more",
+      "value": "More"
+    },
+    {
+      "name": "settings_lists_hero_title",
+      "value": "Organize your chats"
+    },
+    {
+      "name": "settings_devices_hero_title",
+      "value": "Use WhatsApp on more devices"
+    },
+    {
+      "name": "settings_profile_edit_photo",
+      "value": "Edit photo"
+    },
+    {
+      "name": "settings_notification_show",
+      "value": "Show notifications"
+    },
+    {
+      "name": "settings_notification_preview_caption",
+      "value": "Show message text in notifications."
+    },
+    {
+      "name": "settings_privacy_unavailable_value",
+      "value": "Not loaded"
+    },
+    {
+      "name": "settings_section_material_navigation",
+      "value": "Navigation and tabs"
+    },
+    {
+      "name": "settings_section_material_surfaces",
+      "value": "Controls and overlays"
+    },
+    {
+      "name": "chat_attachment_title",
+      "value": "Add to chat"
+    },
+    {
+      "name": "chat_attach_photo",
+      "value": "Photos and videos"
+    },
+    {
+      "name": "chat_attach_camera",
+      "value": "Camera"
+    },
+    {
+      "name": "chat_attach_location",
+      "value": "Location"
+    },
+    {
+      "name": "chat_attach_contact",
+      "value": "Contact"
+    },
+    {
+      "name": "chat_attach_document",
+      "value": "Document"
+    },
+    {
+      "name": "chat_attach_poll",
+      "value": "Poll"
+    },
+    {
+      "name": "chat_attach_event",
+      "value": "Event"
+    },
+    {
+      "name": "chat_poll_question",
+      "value": "Ask a question"
+    },
+    {
+      "name": "chat_poll_option",
+      "value": "Option %d"
+    },
+    {
+      "name": "chat_poll_add",
+      "value": "Add option"
+    },
+    {
+      "name": "chat_poll_multiple",
+      "value": "Allow multiple answers"
+    },
+    {
+      "name": "chat_event_name",
+      "value": "Event name"
+    },
+    {
+      "name": "chat_event_description",
+      "value": "Description (optional)"
+    },
+    {
+      "name": "chat_event_start",
+      "value": "Start time"
+    },
+    {
+      "name": "chat_event_end",
+      "value": "End time"
+    },
+    {
+      "name": "chat_event_has_end",
+      "value": "Include end time"
+    },
+    {
+      "name": "chat_event_location",
+      "value": "Location (optional)"
+    },
+    {
+      "name": "chat_event_time_hint",
+      "value": "Use YYYY-MM-DD HH:mm in local time. Start in the future; end after the start."
+    },
+    {
+      "name": "chat_location_current",
+      "value": "Use current location"
+    },
+    {
+      "name": "chat_location_name",
+      "value": "Place name (optional)"
+    },
+    {
+      "name": "chat_location_latitude",
+      "value": "Latitude (-90 to 90)"
+    },
+    {
+      "name": "chat_location_longitude",
+      "value": "Longitude (-180 to 180)"
+    },
+    {
+      "name": "chat_location_map",
+      "value": "Preview map"
+    },
+    {
+      "name": "chat_location_scope",
+      "value": "Send this location once. Map preview is provided by OpenStreetMap."
+    },
+    {
+      "name": "chat_contact_empty",
+      "value": "No contacts with a confirmed phone number. Add a number from New chat."
+    },
+    {
+      "name": "chat_document_file",
+      "value": "Choose from Files"
+    },
+    {
+      "name": "chat_document_camera",
+      "value": "Photograph a document"
+    },
+    {
+      "name": "chat_attachment_caption",
+      "value": "Add a caption (optional)"
+    },
+    {
+      "name": "chat_attachment_preview_hint",
+      "value": "Confirm to add to the send queue."
+    },
+    {
+      "name": "chat_attachment_back",
+      "value": "Other attachments"
+    },
+    {
+      "name": "chat_attachment_size",
+      "value": "Up to 32 MB per attachment."
+    },
+    {
+      "name": "chat_attachment_offline",
+      "value": "Offline. Regular messages wait in the local queue; disappearing messages require a connection."
+    },
+    {
+      "name": "chat_attachment_failed",
+      "value": "Could not complete this action. Try again."
+    },
+    {
+      "name": "chat_permission_denied",
+      "value": "Permission was denied. Allow access in system settings and try again."
+    },
+    {
+      "name": "chat_microphone_reason",
+      "value": "Record voice messages you choose to send"
+    },
+    {
+      "name": "chat_location_reason",
+      "value": "Send your chosen current location in a chat"
+    },
+    {
+      "name": "chat_recording_failed",
+      "value": "Could not record. Check microphone access and try again."
+    },
+    {
+      "name": "chat_voice_record",
+      "value": "Record a voice message"
+    },
+    {
+      "name": "chat_voice_duration",
+      "value": "%d:%s"
+    },
+    {
+      "name": "chat_voice_delete",
+      "value": "Discard"
+    },
+    {
+      "name": "chat_voice_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "chat_voice_resume",
+      "value": "Resume"
+    },
+    {
+      "name": "chat_voice_finish",
+      "value": "Finish recording"
+    },
+    {
+      "name": "chat_media_load_failed",
+      "value": "Could not load media. It may have expired. Try again."
+    },
+    {
+      "name": "chat_media_save_failed",
+      "value": "Could not save. Choose a location and try again."
+    },
+    {
+      "name": "chat_media_play_failed",
+      "value": "This format could not be played. Save the file to open it with another app."
+    },
+    {
+      "name": "chat_media_save",
+      "value": "Save file"
+    },
+    {
+      "name": "chat_media_saved",
+      "value": "Saved to your chosen location"
+    },
+    {
+      "name": "chat_media_open",
+      "value": "Open media"
+    },
+    {
+      "name": "chat_message_copy",
+      "value": "Copy"
+    },
+    {
+      "name": "chat_message_star",
+      "value": "Star"
+    },
+    {
+      "name": "chat_message_unstar",
+      "value": "Unstar"
+    },
+    {
+      "name": "chat_privacy_lock",
+      "value": "Chat lock"
+    },
+    {
+      "name": "chat_privacy_advanced",
+      "value": "Advanced chat privacy"
+    },
+    {
+      "name": "chat_privacy_encryption",
+      "value": "Encryption"
+    },
+    {
+      "name": "chat_setting_unobserved",
+      "value": "This setting has not been observed for this chat."
+    },
+    {
+      "name": "chat_setting_pending",
+      "value": "Change sent. Waiting for confirmation."
+    },
+    {
+      "name": "chat_ephemeral_scope",
+      "value": "New messages disappear after this timer. Wharmony does not store their contents; sending requires a connection."
+    },
+    {
+      "name": "chat_timer_day",
+      "value": "24 hours"
+    },
+    {
+      "name": "chat_timer_week",
+      "value": "7 days"
+    },
+    {
+      "name": "chat_timer_quarter",
+      "value": "90 days"
+    },
+    {
+      "name": "chat_timer_off",
+      "value": "Off"
+    },
+    {
+      "name": "chat_lock_scope",
+      "value": "Sync chat lock with your WhatsApp devices. This setting does not encrypt the local database."
+    },
+    {
+      "name": "chat_lock_enable",
+      "value": "Lock chat"
+    },
+    {
+      "name": "chat_lock_disable",
+      "value": "Unlock chat"
+    },
+    {
+      "name": "chat_advanced_scope",
+      "value": "Restrict export and automatic saving. Availability on other devices follows WhatsApp synchronization."
+    },
+    {
+      "name": "chat_advanced_enable",
+      "value": "Enable advanced chat privacy"
+    },
+    {
+      "name": "chat_advanced_disable",
+      "value": "Disable advanced chat privacy"
+    },
+    {
+      "name": "chat_report_title",
+      "value": "Report contact"
+    },
+    {
+      "name": "chat_report_consent",
+      "value": "Reporting sends up to 5 recent received messages and required account identifiers to WhatsApp for review. Disappearing and view-once content is excluded."
+    },
+    {
+      "name": "chat_report_allow",
+      "value": "I agree to submit this content"
+    },
+    {
+      "name": "chat_report_result",
+      "value": "Submitted %d of %d messages for review"
+    },
+    {
+      "name": "chat_report_no_messages",
+      "value": "No reportable received messages are stored on this device."
+    },
+    {
+      "name": "chat_save_photos",
+      "value": "Save to Photos"
+    },
+    {
+      "name": "chat_save_photos_scope",
+      "value": "Open an image in Media, links and docs, then choose Save. Images are saved only when you choose to."
+    },
+    {
+      "name": "chat_encryption_scope",
+      "value": "Messages use WhatsApp end-to-end encryption. Verify a security code derived from the actual identity keys."
+    },
+    {
+      "name": "conversation_notifications",
+      "value": "Notifications and mute"
+    },
+    {
+      "name": "conversation_edit_contact",
+      "value": "Edit contact"
+    },
+    {
+      "name": "conversation_edit_name",
+      "value": "Name"
+    },
+    {
+      "name": "conversation_edit_scope",
+      "value": "Save to sync this WhatsApp contact. The phone number comes from the confirmed account identity."
+    },
+    {
+      "name": "conversation_save_contact",
+      "value": "Save contact"
+    },
+    {
+      "name": "conversation_phone",
+      "value": "Mobile"
+    },
+    {
+      "name": "conversation_phone_private",
+      "value": "Phone number unavailable"
+    },
+    {
+      "name": "conversation_voice_call",
+      "value": "Audio"
+    },
+    {
+      "name": "conversation_video_call",
+      "value": "Video"
+    },
+    {
+      "name": "conversation_storage",
+      "value": "Manage chat storage"
+    },
+    {
+      "name": "conversation_save_photos",
+      "value": "Save to Photos"
+    },
+    {
+      "name": "conversation_lock",
+      "value": "Chat lock"
+    },
+    {
+      "name": "conversation_advanced_privacy",
+      "value": "Advanced chat privacy"
+    },
+    {
+      "name": "conversation_encryption",
+      "value": "Encryption"
+    },
+    {
+      "name": "conversation_contact_details",
+      "value": "Contact details"
+    },
+    {
+      "name": "conversation_share_contact",
+      "value": "Share contact"
+    },
+    {
+      "name": "conversation_add_favorite",
+      "value": "Add to Favorites"
+    },
+    {
+      "name": "conversation_remove_favorite",
+      "value": "Remove from Favorites"
+    },
+    {
+      "name": "conversation_add_list",
+      "value": "Add to list"
+    },
+    {
+      "name": "conversation_mute_title",
+      "value": "Notifications"
+    },
+    {
+      "name": "conversation_mute_scope",
+      "value": "Mute settings sync with WhatsApp."
+    },
+    {
+      "name": "conversation_mute_8h",
+      "value": "Mute for 8 hours"
+    },
+    {
+      "name": "conversation_mute_week",
+      "value": "Mute for 1 week"
+    },
+    {
+      "name": "conversation_mute_forever",
+      "value": "Mute always"
+    },
+    {
+      "name": "conversation_unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "conversation_muted",
+      "value": "Muted"
+    },
+    {
+      "name": "conversation_unmuted",
+      "value": "On"
+    },
+    {
+      "name": "conversation_clear_local",
+      "value": "Clear chat on this device"
+    },
+    {
+      "name": "conversation_clear_scope",
+      "value": "Removes saved messages from this device. Messages on other devices are unaffected. Pending or unconfirmed sends must be resolved first."
+    },
+    {
+      "name": "conversation_keep_starred",
+      "value": "Keep starred messages"
+    },
+    {
+      "name": "conversation_confirm_clear",
+      "value": "Confirm clear on this device"
+    },
+    {
+      "name": "conversation_clear_pending",
+      "value": "Resolve pending or unconfirmed sends before clearing this chat."
+    },
+    {
+      "name": "conversation_cleared",
+      "value": "Chat cleared on this device"
+    },
+    {
+      "name": "conversation_block_scope",
+      "value": "This setting syncs with WhatsApp. Blocking stops messages and calls from this contact."
+    },
+    {
+      "name": "conversation_report",
+      "value": "Report"
+    },
+    {
+      "name": "conversation_browser_empty",
+      "value": "No matching saved messages"
+    },
+    {
+      "name": "conversation_browser_scope",
+      "value": "Search the chat history saved on this device."
+    },
+    {
+      "name": "conversation_search_placeholder",
+      "value": "Search chat history"
+    },
+    {
+      "name": "conversation_media_tab",
+      "value": "Media"
+    },
+    {
+      "name": "conversation_links_tab",
+      "value": "Links"
+    },
+    {
+      "name": "conversation_documents_tab",
+      "value": "Documents"
+    },
+    {
+      "name": "conversation_from_me",
+      "value": "You"
+    },
+    {
+      "name": "conversation_star_message",
+      "value": "Star message"
+    },
+    {
+      "name": "conversation_unstar_message",
+      "value": "Unstar message"
+    },
+    {
+      "name": "conversation_show_in_chat",
+      "value": "Show in chat"
+    },
+    {
+      "name": "message_action_reply",
+      "value": "Reply"
+    },
+    {
+      "name": "message_action_reply_content",
+      "value": "Reply to this message"
+    },
+    {
+      "name": "message_action_react",
+      "value": "React"
+    },
+    {
+      "name": "message_action_edit",
+      "value": "Edit message"
+    },
+    {
+      "name": "message_action_revoke",
+      "value": "Delete for everyone"
+    },
+    {
+      "name": "message_action_forward",
+      "value": "Forward to chat"
+    },
+    {
+      "name": "message_action_save",
+      "value": "Submit edit"
+    },
+    {
+      "name": "message_action_close",
+      "value": "Close"
+    },
+    {
+      "name": "message_action_remove_reaction",
+      "value": "Remove my reaction"
+    },
+    {
+      "name": "message_action_requires_connection",
+      "value": "Connect your account to perform this action."
+    },
+    {
+      "name": "message_action_request_failed",
+      "value": "The operation did not complete. A request may already have been sent; check its status before trying again."
+    },
+    {
+      "name": "message_action_submitted",
+      "value": "Submitted; awaiting server acknowledgement"
+    },
+    {
+      "name": "message_action_acknowledged",
+      "value": "Acknowledged by server"
+    },
+    {
+      "name": "message_action_failed",
+      "value": "The server rejected this action"
+    },
+    {
+      "name": "message_action_unknown",
+      "value": "Outcome unknown; not resent automatically"
+    },
+    {
+      "name": "message_action_ack_hint",
+      "value": "Acknowledgement means the server received the action. Recipient display still depends on synchronization."
+    },
+    {
+      "name": "message_action_edit_hint",
+      "value": "Edit text you sent. The server checks the edit window and chat permissions; other linked devices receive the edit."
+    },
+    {
+      "name": "message_action_revoke_hint",
+      "value": "Request deletion from everyone’s chat. Others may already have viewed, saved or forwarded it. The server checks the deletion window."
+    },
+    {
+      "name": "message_action_forward_hint",
+      "value": "Choose an existing chat. A forward is marked and queued as a new message. Disappearing, view-once and restricted content cannot be forwarded."
+    },
+    {
+      "name": "message_edited",
+      "value": "Edited"
+    },
+    {
+      "name": "message_revoked",
+      "value": "This message was deleted"
+    },
+    {
+      "name": "message_starred_scope",
+      "value": "Shows starred messages synchronized to this device for this account."
+    },
+    {
+      "name": "message_action_rejected",
+      "value": "Not sent: the current message, permission or recipient devices do not support this action."
+    },
+    {
+      "name": "message_action_pending",
+      "value": "This message has an unconfirmed action of this type. Wait for synchronization or check an official client; it will not be sent again."
+    },
+    {
+      "name": "message_action_restricted",
+      "value": "Advanced chat privacy prevents forwarding messages from this chat."
+    },
+    {
+      "name": "message_action_unavailable",
+      "value": "This action is not available for this message or chat."
+    },
+    {
+      "name": "message_action_forward_offline",
+      "value": "Your account is offline. Forwards will be queued until the connection is restored."
+    },
+    {
+      "name": "message_action_observed",
+      "value": "Confirmed by account synchronization"
+    },
+    {
+      "name": "message_action_superseded",
+      "value": "Superseded by a later account action"
+    },
+    {
+      "name": "message_action_preparing",
+      "value": "Preparing to send"
+    },
+    {
+      "name": "message_starred_account_required",
+      "value": "Link your account to view its starred messages."
+    },
+    {
+      "name": "chat_inline_play",
+      "value": "Play"
+    },
+    {
+      "name": "chat_inline_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "chat_inline_retry",
+      "value": "Media could not load or play. Tap to retry."
+    },
+    {
+      "name": "chat_camera_unavailable",
+      "value": "The system camera could not open. Check that a camera app and capture support are available, or choose from photos and videos."
+    },
+    {
+      "name": "wallpaper_dim_title",
+      "value": "Wallpaper dimming"
+    },
+    {
+      "name": "wallpaper_dim_caption",
+      "value": "Drag to adjust the dimming. Release to save."
+    },
+    {
+      "name": "wallpaper_dim_light",
+      "value": "Original"
+    },
+    {
+      "name": "wallpaper_dim_dark",
+      "value": "Darker"
+    },
+    {
+      "name": "wallpaper_dim_value",
+      "value": "%d%"
+    },
+    {
+      "name": "home_create",
+      "value": "Create"
+    },
+    {
+      "name": "home_empty",
+      "value": "Nothing here yet."
+    },
+    {
+      "name": "home_channels_no_match",
+      "value": "No followed channels match your search."
+    },
+    {
+      "name": "home_load_more",
+      "value": "Load more"
+    },
+    {
+      "name": "home_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "home_my_status",
+      "value": "My status"
+    },
+    {
+      "name": "home_member_count",
+      "value": "%d members"
+    },
+    {
+      "name": "home_channel_update",
+      "value": "Channel update"
+    },
+    {
+      "name": "home_channel_subscriber_count",
+      "value": "%d followers"
+    },
+    {
+      "name": "home_channel_followed",
+      "value": "Following this channel"
+    },
+    {
+      "name": "home_channel_unfollowed",
+      "value": "Not following this channel"
+    },
+    {
+      "name": "home_channel_membership_unknown",
+      "value": "Following status unavailable"
+    },
+    {
+      "name": "home_check_result",
+      "value": "Check result"
+    },
+    {
+      "name": "home_delete_channel_confirm",
+      "value": "The channel and its updates will be removed from WhatsApp. This cannot be undone. Delete this channel?"
+    },
+    {
+      "name": "home_reaction_submitted",
+      "value": "Reaction submitted."
+    },
+    {
+      "name": "home_call_missed",
+      "value": "Missed call"
+    },
+    {
+      "name": "home_call_elsewhere",
+      "value": "Answered on another device"
+    },
+    {
+      "name": "home_call_cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "home_call_rejected",
+      "value": "Declined"
+    },
+    {
+      "name": "home_call_outgoing",
+      "value": "Outgoing call"
+    },
+    {
+      "name": "home_call_incoming",
+      "value": "Incoming call"
+    },
+    {
+      "name": "home_call_unknown",
+      "value": "Call direction unavailable"
+    },
+    {
+      "name": "home_request_failed",
+      "value": "Could not complete the request. Check your connection and refresh."
+    },
+    {
+      "name": "home_channel_request_failed",
+      "value": "Could not load channels. Check your connection and try again."
+    },
+    {
+      "name": "home_result_unconfirmed",
+      "value": "The result is unconfirmed. Refresh and check before creating or sending again."
+    },
+    {
+      "name": "home_status_audience_error",
+      "value": "Sync your status privacy settings and select permitted recipients. Nothing is sent if the audience is unknown or has changed."
+    },
+    {
+      "name": "home_admin_required",
+      "value": "Only an administrator can perform this action."
+    },
+    {
+      "name": "home_invalid_input",
+      "value": "Check the information you entered."
+    },
+    {
+      "name": "home_channel_post",
+      "value": "Post a channel update"
+    },
+    {
+      "name": "home_create_group",
+      "value": "Create a subgroup"
+    },
+    {
+      "name": "home_description",
+      "value": "Description (optional)"
+    },
+    {
+      "name": "home_recipients",
+      "value": "Selected contacts"
+    },
+    {
+      "name": "home_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "home_select_recipients",
+      "value": "Select contacts"
+    },
+    {
+      "name": "home_status_selected_scope",
+      "value": "Post only to the contacts selected here who are permitted by your synced privacy settings. Status updates expire after 24 hours."
+    },
+    {
+      "name": "home_partial_created",
+      "value": "The community was created, but its description was not saved. Open the created community rather than creating it again."
+    },
+    {
+      "name": "home_open_created",
+      "value": "Open created community"
+    },
+    {
+      "name": "home_confirm_action",
+      "value": "Confirm action"
+    },
+    {
+      "name": "home_confirm_description",
+      "value": "This action will be sent to WhatsApp. Continue?"
+    },
+    {
+      "name": "home_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "home_update_detail",
+      "value": "Update details"
+    },
+    {
+      "name": "home_follow",
+      "value": "Follow channel"
+    },
+    {
+      "name": "home_unfollow",
+      "value": "Unfollow"
+    },
+    {
+      "name": "home_open_chat",
+      "value": "Open chat"
+    },
+    {
+      "name": "home_join_group",
+      "value": "Join group"
+    },
+    {
+      "name": "home_join_pending",
+      "value": "Join request submitted. Waiting for administrator approval."
+    },
+    {
+      "name": "home_delete_status",
+      "value": "Delete this status"
+    },
+    {
+      "name": "home_react_heart",
+      "value": "React with ❤️"
+    },
+    {
+      "name": "home_channel_find_scope",
+      "value": "Search by keyword or enter an invite link. Clear the search to see recommendations from the server."
+    },
+    {
+      "name": "home_channel_invite",
+      "value": "Keyword, invite link or code"
+    },
+    {
+      "name": "call_choose_type",
+      "value": "Choose a call type"
+    },
+    {
+      "name": "call_audio",
+      "value": "Voice call"
+    },
+    {
+      "name": "call_video",
+      "value": "Video call"
+    },
+    {
+      "name": "call_audio_incoming",
+      "value": "Incoming voice call"
+    },
+    {
+      "name": "call_video_incoming",
+      "value": "Incoming video call"
+    },
+    {
+      "name": "call_connecting_media",
+      "value": "Connecting media…"
+    },
+    {
+      "name": "call_in_progress",
+      "value": "Call in progress"
+    },
+    {
+      "name": "call_ended",
+      "value": "Call ended"
+    },
+    {
+      "name": "call_accept",
+      "value": "Answer"
+    },
+    {
+      "name": "call_reject",
+      "value": "Decline"
+    },
+    {
+      "name": "call_hangup",
+      "value": "Hang up"
+    },
+    {
+      "name": "call_mute",
+      "value": "Mute"
+    },
+    {
+      "name": "call_unmute",
+      "value": "Unmute"
+    },
+    {
+      "name": "call_speaker",
+      "value": "Speaker"
+    },
+    {
+      "name": "call_earpiece",
+      "value": "Earpiece"
+    },
+    {
+      "name": "call_close",
+      "value": "Close"
+    },
+    {
+      "name": "call_already_active",
+      "value": "End the current call first."
+    },
+    {
+      "name": "call_audio_failed",
+      "value": "Microphone or audio setup failed. Check permissions and try again."
+    },
+    {
+      "name": "call_video_failed",
+      "value": "Camera or video codec setup failed. Check permissions and device support."
+    },
+    {
+      "name": "call_failed",
+      "value": "The call could not be completed. Check your connection and try again."
+    },
+    {
+      "name": "call_camera_reason",
+      "value": "Capture video during video calls"
+    },
+    {
+      "name": "home_add_media",
+      "value": "Add a photo or video"
+    },
+    {
+      "name": "home_expired",
+      "value": "This update has expired or was deleted."
+    },
+    {
+      "name": "home_status_viewers",
+      "value": "Received view receipts"
+    },
+    {
+      "name": "home_manage_community",
+      "value": "Manage community"
+    },
+    {
+      "name": "home_edit_community",
+      "value": "Edit community description"
+    },
+    {
+      "name": "home_link_group",
+      "value": "Link an existing group"
+    },
+    {
+      "name": "home_unlink_group",
+      "value": "Unlink group"
+    },
+    {
+      "name": "home_leave_community",
+      "value": "Leave community"
+    },
+    {
+      "name": "home_deactivate_community",
+      "value": "Deactivate community"
+    },
+    {
+      "name": "home_group_address",
+      "value": "Group address"
+    },
+    {
+      "name": "home_group_address_hint",
+      "value": "Select a group you administer. Its chat remains available after linking."
+    },
+    {
+      "name": "home_partial_action",
+      "value": "Some changes succeeded. Refresh and check the result before continuing."
+    },
+    {
+      "name": "home_community_management_description",
+      "value": "Leaving removes your community access. Deactivation is for administrators and affects all members."
+    },
+    {
+      "name": "home_edit_channel",
+      "value": "Edit channel information"
+    },
+    {
+      "name": "home_mute_channel",
+      "value": "Mute channel"
+    },
+    {
+      "name": "home_unmute_channel",
+      "value": "Unmute channel"
+    },
+    {
+      "name": "home_delete_channel",
+      "value": "Delete channel"
+    },
+    {
+      "name": "home_reaction_counts",
+      "value": "Reactions"
+    },
+    {
+      "name": "home_poll_options",
+      "value": "Channel poll"
+    },
+    {
+      "name": "home_channel_image",
+      "value": "Image"
+    },
+    {
+      "name": "home_channel_video",
+      "value": "Video"
+    },
+    {
+      "name": "home_channel_sticker",
+      "value": "Sticker"
+    },
+    {
+      "name": "home_channel_open_media",
+      "value": "Tap to view media"
+    },
+    {
+      "name": "home_poll_validation_hint",
+      "value": "Enter a question and 2–12 unique options (up to 100 characters each)."
+    },
+    {
+      "name": "home_poll_submit",
+      "value": "Submit vote"
+    },
+    {
+      "name": "home_poll_vote_submitted",
+      "value": "Vote submitted."
+    },
+    {
+      "name": "home_poll_remove_vote",
+      "value": "Remove my vote"
+    },
+    {
+      "name": "home_poll_vote_status_unknown",
+      "value": "Your vote could not be loaded. The server will determine the result after submission."
+    },
+    {
+      "name": "home_poll_create",
+      "value": "Create a poll"
+    },
+    {
+      "name": "home_poll_switch_to_text",
+      "value": "Switch to text or media post"
+    },
+    {
+      "name": "home_poll_question",
+      "value": "Poll question"
+    },
+    {
+      "name": "home_poll_option_hint",
+      "value": "Option"
+    },
+    {
+      "name": "home_poll_add_option",
+      "value": "Add option"
+    },
+    {
+      "name": "home_poll_remove_option",
+      "value": "Remove this option"
+    },
+    {
+      "name": "home_poll_multiple",
+      "value": "Allow multiple answers"
+    },
+    {
+      "name": "home_poll_multiple_on",
+      "value": "On"
+    },
+    {
+      "name": "home_poll_multiple_off",
+      "value": "Off"
+    },
+    {
+      "name": "call_foreground_required",
+      "value": "Keep the app in the foreground during the call."
+    },
+    {
+      "name": "home_save",
+      "value": "Save"
+    },
+    {
+      "name": "home_invite_lookup",
+      "value": "Look up invite code"
+    },
+    {
+      "name": "home_status_pending",
+      "value": "Waiting to send"
+    },
+    {
+      "name": "home_status_submitted",
+      "value": "Awaiting server confirmation"
+    },
+    {
+      "name": "home_status_acknowledged",
+      "value": "Server acknowledged"
+    },
+    {
+      "name": "home_status_synced",
+      "value": "Synced"
+    },
+    {
+      "name": "home_status_failed",
+      "value": "Could not post"
+    },
+    {
+      "name": "home_status_deleting",
+      "value": "Deleting"
+    },
+    {
+      "name": "home_status_delete_failed",
+      "value": "Could not delete"
+    },
+    {
+      "name": "call_video_unavailable",
+      "value": "Video calls are unavailable on this device. Use a voice call."
+    },
+    {
+      "name": "group_name",
+      "value": "Group name"
+    },
+    {
+      "name": "group_name_placeholder",
+      "value": "Enter a group name"
+    },
+    {
+      "name": "group_members",
+      "value": "Group members"
+    },
+    {
+      "name": "group_members_select",
+      "value": "Select group members"
+    },
+    {
+      "name": "group_members_done",
+      "value": "Done"
+    },
+    {
+      "name": "group_members_selected",
+      "value": "Selected: %d"
+    },
+    {
+      "name": "group_members_required",
+      "value": "Select at least one group member."
+    },
+    {
+      "name": "group_members_empty",
+      "value": "This account has no contacts available for group creation yet."
+    },
+    {
+      "name": "group_members_no_match",
+      "value": "No matching contacts. Try a name or phone number."
+    },
+    {
+      "name": "group_create_unconfirmed",
+      "value": "The result is unconfirmed. Check your chat list before trying to create the group again."
+    },
+    {
+      "name": "group_create_members_partial",
+      "value": "The group was created. Some selected contacts are missing from its member list."
+    },
+    {
+      "name": "group_create_members_unverified",
+      "value": "The group was created. Its members could not be verified yet."
+    },
+    {
+      "name": "group_member_identity_missing",
+      "value": "A selected contact’s phone number could not be verified. Sync contacts and try again, or change your selection."
+    },
+    {
+      "name": "group_member_self",
+      "value": "You’ll join automatically. Remove yourself from the selection."
+    },
+    {
+      "name": "group_open_created",
+      "value": "Open group chat"
+    },
+    {
+      "name": "group_open_failed",
+      "value": "The group was created but could not open. Try again or check your chat list."
+    },
+    {
+      "name": "wallpaper_fern",
+      "value": "Fern"
+    },
+    {
+      "name": "wallpaper_horizon",
+      "value": "Horizon"
+    },
+    {
+      "name": "wallpaper_clay",
+      "value": "Clay"
+    },
+    {
+      "name": "wallpaper_twilight",
+      "value": "Twilight"
+    }
+  ]
+}
